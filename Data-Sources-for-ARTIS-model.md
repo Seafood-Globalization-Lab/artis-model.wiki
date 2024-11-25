@@ -14,3 +14,6 @@ Our model relies on multiple external datasets. This page documents each data so
 - "The harvest of aquatic plants is given in wet weight"
 - "Quantities are given in tonnes (=1000 kg)"
 - "The value of aquaculture, converted from local currencies, is reported in thousands US dollars using appropriate exchange rates and is expressed in nominal terms"
+
+**Licence**
+CC BY–NC–SA 3.0 IGO
