@@ -1,3 +1,5 @@
+## Rough Draft of Data Ingest Instructions
+
 1. Download FAO Global Production to `model_inputs_raw/` folder
 2. Run through `artis-data-ingest` repo to assess what files and file columns may have changed between versions - will inform new `rebuild_fao_[yyyy].R` function
 3. Create new branch in `artis-model` repo - something like `develop-data-ingest-[version descriptor]` 
