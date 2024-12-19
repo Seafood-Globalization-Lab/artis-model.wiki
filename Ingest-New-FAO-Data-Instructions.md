@@ -17,3 +17,7 @@ git checkout develop-data-ingest-v3.0
 cp path/original.txt path/copy.txt
 ```
 5. Check the function contents are appropriate for the new data version - specifically the last code chunk where column names are renamed to match with ARTIS. FIXTIT:: Add all ARTIS columns for a menu of column options
+6. `R/classify_prod_dat.R` 
+
+
+
