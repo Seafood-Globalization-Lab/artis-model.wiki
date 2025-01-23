@@ -2,7 +2,7 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 
 ### ARTIS (aka trade or snet)
 
-| Column Name | Description |
+| Column Name | Description / Values |
 | ----------- | ----------- |
 | `source_country_iso3c` | ISO3c code for the country that produced the specific product  (i.e., fishing nation or aquaculture producer)|
 | `exporter_iso3c` | ISO3c code for direct exporter country |
