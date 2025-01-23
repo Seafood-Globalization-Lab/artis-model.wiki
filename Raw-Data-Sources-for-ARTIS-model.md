@@ -1,7 +1,4 @@
-# Overview
-
-Our model relies on multiple external datasets. This page documents each data source.
-
+The ARTIS model relies on multiple external datasets. This page documents each data source.
 
 # Data Sources
 
@@ -31,12 +28,12 @@ CC BY–NC–SA 3.0 IGO
 | Column Name | Description |
 | ----------- | ----------- |
 
-## Fish Base
+## FishBase
 
 | Column Name | Description |
 | ----------- | ----------- |
 
-## Sealife Base
+## SealifeBase
 
 | Column Name | Description |
 | ----------- | ----------- |
