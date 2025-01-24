@@ -85,7 +85,7 @@ This table contains country attributes used in the ARTIS database. It provides k
 | `owid_region`  | `chr`     | Country's region as defined by Our World in Data       |
 | `continent`    | `chr`     | Country's continent as defined by R countrycode package |
 
-### `code_max_resolved_taxa` Code max resolved taxa 
+### `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
 
 | Column Name          | Data Type | Description                                                      |
@@ -98,7 +98,7 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 ### `products`
 provides attribute data describing the characteristics of seafood products identified by their HS 6-digit codes
 
-### `products` Table  
+### `products`  
 The `products` table provides **attribute data** describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
 
 | Column Name   | Data Type | Description                                                                                   |
