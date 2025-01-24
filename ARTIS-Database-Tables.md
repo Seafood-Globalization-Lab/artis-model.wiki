@@ -1,6 +1,6 @@
 The ARTIS model outputs a series of tables that make up the ARTIS database. These tables are described below with column names and descriptions. 
 
-### ARTIS Trade (aka snet)
+### ARTIS Trade (aka snet) `trade`
 
 | Column Name         | Data Type | Description / Values |
 |--------------------|-----------|----------------------|
@@ -17,7 +17,7 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 | `year`              | `int`     | Year in which trade took place |
 
 
-### ARTIS Consumption
+### ARTIS Consumption `consumption`
 
 | Column Name              | Data Type | Description / Values |
 |--------------------------|-----------|----------------------|
@@ -34,7 +34,7 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 | `original_consumption_live_t` | `dbl` | Live weight equivalent, in tonnes, of species/species group being consumed (no per capita threshold) |
 | `year`                    | `num`     | Year in which the apparent consumption took place |
 
-### Production - FAO
+### Production - FAO `production`
 
 This table has all FAO production records for all countries in ARTIS for 1996 - 2020.
 
@@ -47,7 +47,7 @@ This table has all FAO production records for all countries in ARTIS for 1996 - 
 | `live_weight_t`| `num`     | Live weight in tonnes                                |
 | `year`         | `int`     | Year species was produced                            |
 
-### SAU Production table
+### Production - SAU `production_sau`
 This table has all SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
 
 | Column Name           | Data Type | Description                                         |
@@ -61,7 +61,7 @@ This table has all SAU production records for all countries in ARTIS for 1996 - 
 | `year`               | `int`     | Year species was produced                          |
 | `live_weight_t`      | `num`     | Live weight in tonnes                              |
 
-### Baci table
+### BACI `baci`
 This table has all BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 
 | Column Name        | Data Type | Description                                              |
@@ -73,7 +73,7 @@ This table has all BACI bilateral trade records for all countries in ARTIS for 1
 | `hs_version`       | `chr`     | HS code version for the year used                       |
 | `year`             | `int`     | Year trade occurred                                     |
 
-### Countries table
+### Countries `countries`
 This table contains metadata about countries in the ARTIS database.
 
 | Column Name     | Data Type | Description                                            |
@@ -83,7 +83,7 @@ This table contains metadata about countries in the ARTIS database.
 | `owid_region`  | `chr`     | Country's region as defined by Our World in Data       |
 | `continent`    | `chr`     | Country's continent as defined by R countrycode package |
 
-### Code max resolved taxa table
+### Code max resolved taxa `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
 
 | Column Name          | Data Type | Description                                                      |
@@ -93,7 +93,7 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 | `sciname`           | `chr`     | Original scientific name determined by production records        |
 | `sciname_hs_modified` | `chr`   | More specific/resolved scientific name given HS version and HS product |
 
-### Products table
+### Products `products`
 This table contains information about what each HS 6-digit code represents.
 
 | Column Name   | Data Type | Description                                                                                   |
