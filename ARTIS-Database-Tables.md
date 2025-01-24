@@ -76,7 +76,7 @@ BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 | `year`             | `int`     | Year trade occurred                                     |
 
 ### `countries` 
-This table contains country attributes used in the ARTIS database. It provides key identifiers and classifications for each country
+Attribute data about countries that contains key identifiers and classifications for each country.
 
 | Column Name     | Data Type | Description                                            |
 |----------------|-----------|--------------------------------------------------------|
@@ -95,11 +95,8 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 | `sciname`           | `chr`     | Original scientific name determined by production records        |
 | `sciname_hs_modified` | `chr`   | More specific/resolved scientific name given HS version and HS product |
 
-### `products`
-provides attribute data describing the characteristics of seafood products identified by their HS 6-digit codes
-
 ### `products`  
-The `products` table provides **attribute data** describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
+Attribute data describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
 
 | Column Name   | Data Type | Description                                                                                   |
 |---------------|-----------|-----------------------------------------------------------------------------------------------|
