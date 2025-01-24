@@ -2,37 +2,105 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 
 ### ARTIS Trade (aka snet)
 
-| Column Name | Description / Values |
-| ----------- | ----------- |
-| `source_country_iso3c` | ISO3c code for the country that produced the specific product  (i.e., fishing nation or aquaculture producer)|
-| `exporter_iso3c` | ISO3c code for direct exporter country |
-| `importer_iso3c` | ISO3c code for direct importer country |
-| `hs6` | HS 6-digit code used to identify what product is being traded |
-| `sciname` | species/species group name traded under the specific HS product and 6-digit code|
-| `habitat`| habitat in which species/species group was produced: <br> *  `marine`  - the species produced or caught is a marine organism <br> * `inland` - the species produced or caught is a freshwater organism <br> * `unknown`  - the habitat of the species produced or caught is a unknown |
-| `method` | defines method of production: <br> * `aquaculture` - the organism was produced via aquaculture <br> * `capture` - the organism was wild caught <br> * `unknown` - the production method of the organism is unknown|
-| `dom_source` | Identifies the source for the export: <br> * `domestic` - An export where the specific product was produced in the same country as it was exported from <br> * `foreign` - An export where a specific product is imported from a source country and then re-exported by another country <br> * `error` - An export that cannot be explained by domestic or foreign export records nor production records|
-| `product_weight_t` | product weight of trade record, in tonnes |
-| `live_weight_t` | live weight equivalent of trade record, in tonnes |
-| `year` | year in which trade took place |
+| Column Name         | Data Type | Description / Values |
+|--------------------|-----------|----------------------|
+| `source_country_iso3c` | `chr`     | ISO3c code for the country that produced the specific product (i.e., fishing nation or aquaculture producer) |
+| `exporter_iso3c`    | `chr`     | ISO3c code for direct exporter country |
+| `importer_iso3c`    | `chr`     | ISO3c code for direct importer country |
+| `hs6`               | `int`     | HS 6-digit code used to identify what product is being traded |
+| `sciname`           | `chr`     | Species/species group name traded under the specific HS product and 6-digit code |
+| `habitat`           | `chr`     | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
+| `method`            | `chr`     | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
+| `dom_source`        | `chr`     | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from a source country and then re-exported by another country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
+| `product_weight_t`  | `num`     | Product weight of trade record, in tonnes |
+| `live_weight_t`     | `num`     | Live weight equivalent of trade record, in tonnes |
+| `year`              | `int`     | Year in which trade took place |
+
 
 ### ARTIS Consumption
 
-| Column Name | Description / Values |
-| ----------- | ----------- |
-| `source_country_iso3c` | ISO3c code for the country that produced the specific product  (i.e., fishing nation or aquaculture producer) |
-| `exporter_iso3c` | ISO3c code for the country that was the final exporter before it arrived at the consuming country |
-| `consumer_iso3c` | ISO3c code for the country consuming the species/species group |
-| `consumption_type` | indicator of whether the consumed product is domestic or foreign: <br> * `domestic` - the consuming country is the same as the producing country <br> * `foreign` - the consuming country is different than the producing country |
-| `sciname` | species/species group name |
-| `sciname_hs_modified` | the most resolved version of the species/species group name based on the best taxonomic resolution of the underlying HS code that it was traded under |
-| `habitat`| habitat in which species/species group was produced: <br> *  `marine`  - the species produced or caught is a marine organism <br> * `inland` - the species produced or caught is a freshwater organism <br> * `unknown`  - the habitat of the species produced or caught is a unknown |
-| `method` | defines method of production: <br> * `aquaculture` - the organism was produced via aquaculture <br> * `capture` - the organism was wild caught <br> * `unknown` - the production method of the organism is unknown|
-| `dom_source` | Identifies the source for the export: <br> * `domestic` - An export where the specific product was produced in the same country as it was exported from <br> * `foreign` - An export where a specific product is imported from a source country and then re-exported by another country <br> * `error` - An export that cannot be explained by domestic or foreign export records nor production records |
-| `consumption_live_t` | live weight equivalent, in tonnes, of species/species group being consumed (per capita thresholded at 100 kg) |
-`original_consumption_live_t` | live weight equivalent, in tonnes, of species/species group being consumed (no per capita thresholded) |
-| `year` | year in which the apparent consumption took place |
+| Column Name              | Data Type | Description / Values |
+|--------------------------|-----------|----------------------|
+| `source_country_iso3c`    | `chr`     | ISO3c code for the country that produced the specific product (i.e., fishing nation or aquaculture producer) |
+| `exporter_iso3c`          | `chr`     | ISO3c code for the country that was the final exporter before it arrived at the consuming country |
+| `consumer_iso3c`          | `chr`     | ISO3c code for the country consuming the species/species group |
+| `consumption_type`        | `chr`     | Indicator of whether the consumed product is domestic or foreign: <br> * `domestic` - the consuming country is the same as the producing country <br> * `foreign` - the consuming country is different than the producing country |
+| `sciname`                 | `chr`     | Species/species group name |
+| `sciname_hs_modified`     | `int`     | The most resolved version of the species/species group name based on the best taxonomic resolution of the underlying HS code that it was traded under |
+| `habitat`                 | `chr`     | Habitat in which species/species group was produced: <br> * `marine` - the species produced or caught is a marine organism <br> * `inland` - the species produced or caught is a freshwater organism <br> * `unknown` - the habitat of the species produced or caught is unknown |
+| `method`                  | `chr`     | Defines method of production: <br> * `aquaculture` - the organism was produced via aquaculture <br> * `capture` - the organism was wild caught <br> * `unknown` - the production method of the organism is unknown |
+| `dom_source`        | `chr`     | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from a source country and then re-exported by another country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
+| `consumption_live_t`      | `num`     | Live weight equivalent, in tonnes, of species/species group being consumed (per capita thresholded at 100 kg) |
+| `original_consumption_live_t` | `dbl` | Live weight equivalent, in tonnes, of species/species group being consumed (no per capita threshold) |
+| `year`                    | `num`     | Year in which the apparent consumption took place |
 
+### Production - FAO
 
+This table has all FAO production records for all countries in ARTIS for 1996 - 2020.
+
+| Column Name    | Data Type | Description                                          |
+|----------------|-----------|------------------------------------------------------|
+| `iso3c`        | `chr`     | ISO3 code for the producing country                  |
+| `sciname`      | `chr`     | Species produced (matches with `sciname` column in `sciname` table) |
+| `method`       | `chr`     | Production method *(aquaculture/capture/unknown)*    |
+| `habitat`      | `chr`     | Habitat where species resides *(marine/inland/unknown)* |
+| `live_weight_t`| `num`     | Live weight in tonnes                                |
+| `year`         | `int`     | Year species was produced                            |
+
+### SAU Production table
+This table has all SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
+
+| Column Name           | Data Type | Description                                         |
+|----------------------|-----------|-----------------------------------------------------|
+| `country_name_en`     | `chr`     | Producing country name in English                   |
+| `country_iso3_alpha`  | `chr`     | Producing country ISO3 3-letter code                |
+| `country_iso3_numeric`| `int`     | Producing country ISO3 numeric code                 |
+| `eez`                | `chr`     | Exclusive Economic Zone                            |
+| `sector`             | `chr`     | Economic sector                                    |
+| `sciname`            | `chr`     | Species produced (matches with `sciname` column in `sciname` table) |
+| `year`               | `int`     | Year species was produced                          |
+| `live_weight_t`      | `num`     | Live weight in tonnes                              |
+
+### Baci table
+This table has all BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
+
+| Column Name        | Data Type | Description                                              |
+|-------------------|-----------|----------------------------------------------------------|
+| `exporter_iso3c`   | `chr`     | ISO3 3-letter code for direct ***exporter*** country     |
+| `importer_iso3c`   | `chr`     | ISO3 3-letter code for direct ***importer*** country     |
+| `hs6`              | `int`     | HS 6-digit code used to identify what product is being traded |
+| `product_weight_t` | `num`     | Product weight in tonnes                                |
+| `hs_version`       | `chr`     | HS code version for the year used                       |
+| `year`             | `int`     | Year trade occurred                                     |
+
+### Countries table
+This table contains metadata about countries in the ARTIS database.
+
+| Column Name     | Data Type | Description                                            |
+|----------------|-----------|--------------------------------------------------------|
+| `iso3c`        | `chr`     | ISO3 3-letter code for country                          |
+| `country_name` | `chr`     | Country name in English                                |
+| `owid_region`  | `chr`     | Country's region as defined by Our World in Data       |
+| `continent`    | `chr`     | Country's continent as defined by R countrycode package |
+
+### Code max resolved taxa table
+This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
+
+| Column Name          | Data Type | Description                                                      |
+|---------------------|-----------|------------------------------------------------------------------|
+| `hs_version`        | `chr`     | HS code version for the year                                     |
+| `hs6`               | `int`     | HS 6-digit code used to identify what product is being traded    |
+| `sciname`           | `chr`     | Original scientific name determined by production records        |
+| `sciname_hs_modified` | `chr`   | More specific/resolved scientific name given HS version and HS product |
+
+### Products table
+This table contains information about what each HS 6-digit code represents.
+
+| Column Name   | Data Type | Description                                                                                   |
+|---------------|-----------|-----------------------------------------------------------------------------------------------|
+| `hs6`         | `int`     | HS 6-digit product code                                                                       |
+| `description` | `chr`     | Product description                                                                          |
+| `presentation`| `chr`     | Product form ***(fillet, whole, fats and oils, non-fish, non-fmp form, other body parts, other meat, livers and roes)*** |
+| `state`       | `chr`     | Product state ***(live, frozen, preserved, fresh, not for humans, reduced)***                  |
 
 
