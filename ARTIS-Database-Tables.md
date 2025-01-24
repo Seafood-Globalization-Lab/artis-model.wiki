@@ -1,6 +1,7 @@
 The ARTIS model outputs a series of tables that make up the ARTIS database. These tables are described below with column names and descriptions. 
 
-### `trade` ARTIS Trade (aka snet) 
+### `trade` 
+ARTIS trade flows (aka snet) 
 
 | Column Name         | Data Type | Description / Values |
 |--------------------|-----------|----------------------|
@@ -17,8 +18,8 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 | `year`              | `int`     | Year in which trade took place |
 
 
-### `consumption` ARTIS Consumption 
-This table contains consumption estimates from trade.
+### `consumption`  
+ARTIS consumption estimates from trade.
 
 | Column Name              | Data Type | Description / Values |
 |--------------------------|-----------|----------------------|
@@ -35,9 +36,9 @@ This table contains consumption estimates from trade.
 | `original_consumption_live_t` | `dbl` | Live weight equivalent, in tonnes, of species/species group being consumed (no per capita threshold) |
 | `year`                    | `num`     | Year in which the apparent consumption took place |
 
-### `production` Production - FAO 
+### `production`
 
-This table has all FAO production records for all countries in ARTIS for 1996 - 2020.
+FAO production records for all countries in ARTIS for 1996 - 2020.
 
 | Column Name    | Data Type | Description                                          |
 |----------------|-----------|------------------------------------------------------|
@@ -48,8 +49,8 @@ This table has all FAO production records for all countries in ARTIS for 1996 - 
 | `live_weight_t`| `num`     | Live weight in tonnes                                |
 | `year`         | `int`     | Year species was produced                            |
 
-### `production_sau` Production - SAU 
-This table has all SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
+### `production_sau` 
+All SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
 
 | Column Name           | Data Type | Description                                         |
 |----------------------|-----------|-----------------------------------------------------|
@@ -62,8 +63,8 @@ This table has all SAU production records for all countries in ARTIS for 1996 - 
 | `year`               | `int`     | Year species was produced                          |
 | `live_weight_t`      | `num`     | Live weight in tonnes                              |
 
-### `baci` BACI 
-This table has all BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
+### `baci` 
+BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 
 | Column Name        | Data Type | Description                                              |
 |-------------------|-----------|----------------------------------------------------------|
@@ -74,8 +75,8 @@ This table has all BACI bilateral trade records for all countries in ARTIS for 1
 | `hs_version`       | `chr`     | HS code version for the year used                       |
 | `year`             | `int`     | Year trade occurred                                     |
 
-### `countries` Countries 
-This table contains metadata about countries in the ARTIS database.
+### `countries` 
+This table contains country attributes used in the ARTIS database. It provides key identifiers and classifications for each country
 
 | Column Name     | Data Type | Description                                            |
 |----------------|-----------|--------------------------------------------------------|
@@ -94,14 +95,18 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 | `sciname`           | `chr`     | Original scientific name determined by production records        |
 | `sciname_hs_modified` | `chr`   | More specific/resolved scientific name given HS version and HS product |
 
-### `products` Products 
-This table contains information about what each HS 6-digit code represents.
+### `products`
+provides attribute data describing the characteristics of seafood products identified by their HS 6-digit codes
+
+### `products` Table  
+The `products` table provides **attribute data** describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
 
 | Column Name   | Data Type | Description                                                                                   |
 |---------------|-----------|-----------------------------------------------------------------------------------------------|
-| `hs6`         | `int`     | HS 6-digit product code                                                                       |
-| `description` | `chr`     | Product description                                                                          |
-| `presentation`| `chr`     | Product form ***(fillet, whole, fats and oils, non-fish, non-fmp form, other body parts, other meat, livers and roes)*** |
-| `state`       | `chr`     | Product state ***(live, frozen, preserved, fresh, not for humans, reduced)***                  |
+| `hs6`         | `int`     | HS 6-digit product code representing the specific product category                            |
+| `description` | `chr`     | General description of the product                                                            |
+| `presentation`| `chr`     | Product form: <br> * `whole` <br> * `livers and roes` <br> * `fillet` <br> * `other meat` <br> * `flours, meals, pellets` <br> * `non-fish, non-fmp form` <br> * `fats and oils` <br> * `other body parts` |
+| `state`       | `chr`     | Product state: <br> * `live` <br> * `frozen` <br> * `preserved` <br> * `fresh` <br> * `not for humans` <br> * `reduced` |
+
 
 
