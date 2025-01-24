@@ -44,8 +44,8 @@ FAO production records for all countries in ARTIS for 1996 - 2020.
 |----------------|-----------|------------------------------------------------------|
 | `iso3c`        | `chr`     | ISO3 code for the producing country                  |
 | `sciname`      | `chr`     | Species produced (matches with `sciname` column in `sciname` table) |
-| `method`       | `chr`     | Production method *(aquaculture/capture/unknown)*    |
-| `habitat`      | `chr`     | Habitat where species resides *(marine/inland/unknown)* |
+| `method`            | `chr`     | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
+| `habitat`           | `chr`     | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
 | `live_weight_t`| `num`     | Live weight in tonnes                                |
 | `year`         | `int`     | Year species was produced                            |
 
@@ -75,16 +75,6 @@ BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 | `hs_version`       | `chr`     | HS code version for the year used                       |
 | `year`             | `int`     | Year trade occurred                                     |
 
-### `countries` 
-Attribute data about countries that contains key identifiers and classifications for each country.
-
-| Column Name     | Data Type | Description                                            |
-|----------------|-----------|--------------------------------------------------------|
-| `iso3c`        | `chr`     | ISO3 3-letter code for country                          |
-| `country_name` | `chr`     | Country name in English                                |
-| `owid_region`  | `chr`     | Country's region as defined by Our World in Data       |
-| `continent`    | `chr`     | Country's continent as defined by R countrycode package |
-
 ### `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
 
@@ -94,6 +84,16 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 | `hs6`               | `int`     | HS 6-digit code used to identify what product is being traded    |
 | `sciname`           | `chr`     | Original scientific name determined by production records        |
 | `sciname_hs_modified` | `chr`   | More specific/resolved scientific name given HS version and HS product |
+
+### `countries` 
+Attribute data about countries that contains key identifiers and classifications for each country.
+
+| Column Name     | Data Type | Description                                            |
+|----------------|-----------|--------------------------------------------------------|
+| `iso3c`        | `chr`     | ISO3 3-letter code for country                          |
+| `country_name` | `chr`     | Country name in English                                |
+| `owid_region`  | `chr`     | Country's region as defined by Our World in Data       |
+| `continent`    | `chr`     | Country's continent as defined by R countrycode package |
 
 ### `products`  
 Attribute data describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
