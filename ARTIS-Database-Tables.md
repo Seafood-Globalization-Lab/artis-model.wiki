@@ -106,12 +106,13 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 ### `countries` 
 Attribute data about countries that contains key identifiers and classifications for each country.
 
-| Column Name     | Data Type | Description                                            |
-|----------------|-----------|--------------------------------------------------------|
-| `iso3c`        | `chr`     | ISO3 3-letter code for country                          |
-| `country_name` | `chr`     | Country name in English                                |
-| `owid_region`  | `chr`     | Country's region as defined by Our World in Data       |
-| `continent`    | `chr`     | Country's continent as defined by R countrycode package |
+| Column Name     | R Data Type | Database Data Type  | Description                                            |
+|----------------|------------|--------------------|--------------------------------------------------------|
+| `iso3c`        | `chr`      | `VARCHAR(3)`      | ISO3 3-letter code for country                          |
+| `country_name` | `chr`      | `VARCHAR(100)`    | Country name in English                                |
+| `owid_region`  | `chr`      | `VARCHAR(100)`    | Country's region as defined by Our World in Data       |
+| `continent`    | `chr`      | `VARCHAR(100)`    | Country's continent as defined by R countrycode package |
+
 
 ### `products`  
 Attribute data describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
