@@ -117,12 +117,15 @@ Attribute data about countries that contains key identifiers and classifications
 ### `products`  
 Attribute data describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
 
-| Column Name   | Data Type | Description                                                                                   |
-|---------------|-----------|-----------------------------------------------------------------------------------------------|
-| `hs6`         | `int`     | HS 6-digit product code representing the specific product category                            |
-| `description` | `chr`     | General description of the product                                                            |
-| `presentation`| `chr`     | Product form: <br> * `whole` <br> * `livers and roes` <br> * `fillet` <br> * `other meat` <br> * `flours, meals, pellets` <br> * `non-fish, non-fmp form` <br> * `fats and oils` <br> * `other body parts` |
-| `state`       | `chr`     | Product state: <br> * `live` <br> * `frozen` <br> * `preserved` <br> * `fresh` <br> * `not for humans` <br> * `reduced` |
+| Column Name     | R Data Type | Database Data Type  | Description                                                                                   |
+|---------------|------------|--------------------|-----------------------------------------------------------------------------------------------|
+| `hs6`         | `chr`      | `VARCHAR(6) NOT NULL` | HS 6-digit product code representing the specific product category                            |
+| `description` | `chr`      | `VARCHAR(255)`    | General description of the product                                                            |
+| `parent`      | `chr`      | `VARCHAR(6)`      | Parent HS6 code used for hierarchical classification                                         |
+| `hs_version`  | `chr`      | `VARCHAR(4)`      | HS code version for the year used                                                             |
+| `presentation`| `chr`      | `VARCHAR(25)`     | Product form: <br> * `whole` <br> * `livers and roes` <br> * `fillet` <br> * `other meat` <br> * `flours, meals, pellets` <br> * `non-fish, non-fmp form` <br> * `fats and oils` <br> * `other body parts` |
+| `state`       | `chr`      | `VARCHAR(20)`     | Product state: <br> * `live` <br> * `frozen` <br> * `preserved` <br> * `fresh` <br> * `not for humans` <br> * `reduced` |
+
 
 
 
