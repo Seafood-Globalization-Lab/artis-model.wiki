@@ -12,7 +12,7 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 ### `trade` 
 ARTIS trade flows (aka snet) 
 
-[https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_snet.sql](SQL table schema) in `Seafood-Globalization-Lab/artis-database` repo 
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_snet.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
 | Column Name         | R Data Type | Database Data Type | Description / Values |
 |--------------------|-------------|--------------------|----------------------|
