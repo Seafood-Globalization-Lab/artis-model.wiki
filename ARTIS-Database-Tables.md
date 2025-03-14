@@ -33,6 +33,8 @@ ARTIS trade flows (aka snet)
 ### `consumption`  
 ARTIS consumption estimates from trade.
 
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_complete_consumption.sql) in `Seafood-Globalization-Lab/artis-database` repo 
+
 | Column Name                | R Data Type | Database Data Type | Description / Values |
 |----------------------------|------------|--------------------|----------------------|
 | `year`                     | `int`      | `INTEGER`         | Year in which the apparent consumption took place |
@@ -54,6 +56,9 @@ ARTIS consumption estimates from trade.
 ### `production`
 
 FAO production records for all countries in ARTIS for 1996 - 2020.
+
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_production.sql) in `Seafood-Globalization-Lab/artis-database` repo 
+
 | Column Name      | R Data Type | Database Data Type | Description                                          |
 |------------------|------------|--------------------|------------------------------------------------------|
 | `iso3c`         | `chr`      | `VARCHAR(3)`      | ISO3 code for the producing country |
@@ -66,6 +71,8 @@ FAO production records for all countries in ARTIS for 1996 - 2020.
 
 ### `production_sau` 
 All SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
+
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_sau_production.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
 | Column Name           | R Data Type | Database Data Type  | Description                                         |
 |----------------------|------------|--------------------|-----------------------------------------------------|
@@ -82,6 +89,8 @@ All SAU production records for all countries in ARTIS for 1996 - 2019. Note all 
 ### `baci` 
 BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_baci.sql) in `Seafood-Globalization-Lab/artis-database` repo 
+
 | Column Name        | R Data Type | Database Data Type  | Description                                              |
 |-------------------|------------|--------------------|----------------------------------------------------------|
 | `exporter_iso3c`   | `chr`      | `VARCHAR(3)`      | ISO3 3-letter code for direct ***exporter*** country     |
@@ -95,6 +104,8 @@ BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 ### `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
 
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_code_max_resolved_taxa.sql) in `Seafood-Globalization-Lab/artis-database` repo 
+
 | Column Name            | R Data Type | Database Data Type  | Description                                                      |
 |------------------------|------------|--------------------|------------------------------------------------------------------|
 | `hs_version`          | `chr`      | `VARCHAR(4)`      | HS code version for the year                                     |
@@ -106,6 +117,9 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 ### `countries` 
 Attribute data about countries that contains key identifiers and classifications for each country.
 
+
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_countries.sql) in `Seafood-Globalization-Lab/artis-database` repo 
+
 | Column Name     | R Data Type | Database Data Type  | Description                                            |
 |----------------|------------|--------------------|--------------------------------------------------------|
 | `iso3c`        | `chr`      | `VARCHAR(3)`      | ISO3 3-letter code for country                          |
@@ -116,6 +130,8 @@ Attribute data about countries that contains key identifiers and classifications
 
 ### `products`  
 Attribute data describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
+
+[SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_products.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
 | Column Name     | R Data Type | Database Data Type  | Description                                                                                   |
 |---------------|------------|--------------------|-----------------------------------------------------------------------------------------------|
