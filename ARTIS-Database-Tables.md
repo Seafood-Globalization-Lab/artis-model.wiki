@@ -56,7 +56,6 @@ ARTIS consumption estimates from trade.
 FAO production records for all countries in ARTIS for 1996 - 2020.
 | Column Name      | R Data Type | Database Data Type | Description                                          |
 |------------------|------------|--------------------|------------------------------------------------------|
-| `record_id`      | `int`      | `SERIAL PRIMARY KEY` | Unique record identifier (auto-incrementing) |
 | `iso3c`         | `chr`      | `VARCHAR(3)`      | ISO3 code for the producing country |
 | `sciname`       | `chr`      | `VARCHAR(100)`    | Species produced (matches with `sciname` column in `sciname` table) |
 | `method`        | `chr`      | `VARCHAR(12)`     | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
