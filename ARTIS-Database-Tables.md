@@ -82,14 +82,15 @@ All SAU production records for all countries in ARTIS for 1996 - 2019. Note all 
 ### `baci` 
 BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 
-| Column Name        | Data Type | Description                                              |
-|-------------------|-----------|----------------------------------------------------------|
-| `exporter_iso3c`   | `chr`     | ISO3 3-letter code for direct ***exporter*** country     |
-| `importer_iso3c`   | `chr`     | ISO3 3-letter code for direct ***importer*** country     |
-| `hs6`              | `int`     | HS 6-digit code used to identify what product is being traded |
-| `product_weight_t` | `num`     | Product weight in tonnes                                |
-| `hs_version`       | `chr`     | HS code version for the year used                       |
-| `year`             | `int`     | Year trade occurred                                     |
+| Column Name        | R Data Type | Database Data Type  | Description                                              |
+|-------------------|------------|--------------------|----------------------------------------------------------|
+| `exporter_iso3c`   | `chr`      | `VARCHAR(3)`      | ISO3 3-letter code for direct ***exporter*** country     |
+| `importer_iso3c`   | `chr`      | `VARCHAR(3)`      | ISO3 3-letter code for direct ***importer*** country     |
+| `hs6`              | `chr`      | `VARCHAR(6)`      | HS 6-digit code used to identify what product is being traded |
+| `product_weight_t` | `num`      | `FLOAT`           | Product weight in tonnes                                |
+| `hs_version`       | `chr`      | `VARCHAR(4)`      | HS code version for the year used                       |
+| `year`             | `int`      | `INTEGER`         | Year trade occurred                                     |
+
 
 ### `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
