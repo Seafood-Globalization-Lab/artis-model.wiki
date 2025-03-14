@@ -54,15 +54,16 @@ ARTIS consumption estimates from trade.
 ### `production`
 
 FAO production records for all countries in ARTIS for 1996 - 2020.
+| Column Name      | R Data Type | Database Data Type | Description                                          |
+|------------------|------------|--------------------|------------------------------------------------------|
+| `record_id`      | `int`      | `SERIAL PRIMARY KEY` | Unique record identifier (auto-incrementing) |
+| `iso3c`         | `chr`      | `VARCHAR(3)`      | ISO3 code for the producing country |
+| `sciname`       | `chr`      | `VARCHAR(100)`    | Species produced (matches with `sciname` column in `sciname` table) |
+| `method`        | `chr`      | `VARCHAR(12)`     | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
+| `habitat`       | `chr`      | `VARCHAR(6)`      | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
+| `live_weight_t` | `num`      | `FLOAT`           | Live weight in tonnes |
+| `year`          | `int`      | `INTEGER`         | Year species was produced |
 
-| Column Name    | Data Type | Description                                          |
-|----------------|-----------|------------------------------------------------------|
-| `iso3c`        | `chr`     | ISO3 code for the producing country                  |
-| `sciname`      | `chr`     | Species produced (matches with `sciname` column in `sciname` table) |
-| `method`            | `chr`     | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
-| `habitat`           | `chr`     | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
-| `live_weight_t`| `num`     | Live weight in tonnes                                |
-| `year`         | `int`     | Year species was produced                            |
 
 ### `production_sau` 
 All SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
