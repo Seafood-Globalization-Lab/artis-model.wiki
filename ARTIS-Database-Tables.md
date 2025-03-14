@@ -67,16 +67,17 @@ FAO production records for all countries in ARTIS for 1996 - 2020.
 ### `production_sau` 
 All SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
 
-| Column Name           | Data Type | Description                                         |
-|----------------------|-----------|-----------------------------------------------------|
-| `country_name_en`     | `chr`     | Producing country name in English                   |
-| `country_iso3_alpha`  | `chr`     | Producing country ISO3 3-letter code                |
-| `country_iso3_numeric`| `int`     | Producing country ISO3 numeric code                 |
-| `eez`                | `chr`     | Exclusive Economic Zone                            |
-| `sector`             | `chr`     | Economic sector                                    |
-| `sciname`            | `chr`     | Species produced (matches with `sciname` column in `sciname` table) |
-| `year`               | `int`     | Year species was produced                          |
-| `live_weight_t`      | `num`     | Live weight in tonnes                              |
+| Column Name           | R Data Type | Database Data Type  | Description                                         |
+|----------------------|------------|--------------------|-----------------------------------------------------|
+| `country_name_en`     | `chr`      | `VARCHAR(32)`     | Producing country name in English                   |
+| `country_iso3_alpha`  | `chr`      | `VARCHAR(3)`      | Producing country ISO3 3-letter code                |
+| `country_iso3_numeric`| `int`      | `VARCHAR(3)`      | Producing country ISO3 numeric code                 |
+| `eez`                | `chr`      | `VARCHAR(42)`     | Exclusive Economic Zone                            |
+| `sector`             | `chr`      | `VARCHAR(12)`     | Economic sector                                    |
+| `sciname`            | `chr`      | `VARCHAR(33)`     | Species produced (matches with `sciname` column in `sciname` table) |
+| `year`               | `int`      | `INTEGER`         | Year species was produced                          |
+| `live_weight_t`      | `num`      | `FLOAT`           | Live weight in tonnes                              |
+
 
 ### `baci` 
 BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
