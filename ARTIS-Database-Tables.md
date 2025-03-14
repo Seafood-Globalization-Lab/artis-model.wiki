@@ -95,12 +95,13 @@ BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 ### `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
 
-| Column Name          | Data Type | Description                                                      |
-|---------------------|-----------|------------------------------------------------------------------|
-| `hs_version`        | `chr`     | HS code version for the year                                     |
-| `hs6`               | `int`     | HS 6-digit code used to identify what product is being traded    |
-| `sciname`           | `chr`     | Original scientific name determined by production records        |
-| `sciname_hs_modified` | `chr`   | More specific/resolved scientific name given HS version and HS product |
+| Column Name            | R Data Type | Database Data Type  | Description                                                      |
+|------------------------|------------|--------------------|------------------------------------------------------------------|
+| `hs_version`          | `chr`      | `VARCHAR(4)`      | HS code version for the year                                     |
+| `hs6`                | `chr`      | `VARCHAR(6)`      | HS 6-digit code used to identify what product is being traded    |
+| `sciname`            | `chr`      | `VARCHAR(100)`    | Original scientific name determined by production records        |
+| `sciname_hs_modified` | `chr`      | `VARCHAR(100)`    | More specific/resolved scientific name given HS version and HS product |
+
 
 ### `countries` 
 Attribute data about countries that contains key identifiers and classifications for each country.
