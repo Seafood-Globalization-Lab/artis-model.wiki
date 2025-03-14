@@ -12,19 +12,20 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 ### `trade` 
 ARTIS trade flows (aka snet) 
 
-| Column Name         | Data Type | Description / Values |
-|--------------------|-----------|----------------------|
-| `source_country_iso3c` | `chr`     | ISO3c code for the country that produced the specific product (i.e., fishing nation or aquaculture producer) |
-| `exporter_iso3c`    | `chr`     | ISO3c code for direct exporter country |
-| `importer_iso3c`    | `chr`     | ISO3c code for direct importer country |
-| `hs6`               | `int`     | HS 6-digit code used to identify what product is being traded |
-| `sciname`           | `chr`     | Species/species group name traded under the specific HS product and 6-digit code |
-| `habitat`           | `chr`     | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
-| `method`            | `chr`     | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
-| `dom_source`        | `chr`     | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from a source country and then re-exported by another country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
-| `product_weight_t`  | `num`     | Product weight of trade record, in tonnes |
-| `live_weight_t`     | `num`     | Live weight equivalent of trade record, in tonnes |
-| `year`              | `int`     | Year in which trade took place |
+| Column Name         | R Data Type | Database Data Type | Description / Values |
+|--------------------|-------------|--------------------|----------------------|
+| `source_country_iso3c` | `chr`       | `VARCHAR(7)`      | ISO3c code for the country that produced the specific product (i.e., fishing nation or aquaculture producer) |
+| `exporter_iso3c`    | `chr`       | `VARCHAR(3)`      | ISO3c code for direct exporter country |
+| `importer_iso3c`    | `chr`       | `VARCHAR(3)`      | ISO3c code for direct importer country |
+| `hs6`               | `chr`       | `VARCHAR(6)`      | HS 6-digit code used to identify what product is being traded |
+| `sciname`           | `chr`       | `VARCHAR(100)`    | Species/species group name traded under the specific HS product and 6-digit code |
+| `habitat`           | `chr`       | `VARCHAR(100)`    | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
+| `method`            | `chr`       | `VARCHAR(100)`    | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
+| `dom_source`        | `chr`       | `VARCHAR(100)`    | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from a source country and then re-exported by another country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
+| `product_weight_t`  | `num`       | `FLOAT`          | Product weight of trade record, in tonnes |
+| `live_weight_t`     | `num`       | `FLOAT`          | Live weight equivalent of trade record, in tonnes |
+| `year`              | `int`       | `INT`            | Year in which trade took place |
+
 
 
 ### `consumption`  
