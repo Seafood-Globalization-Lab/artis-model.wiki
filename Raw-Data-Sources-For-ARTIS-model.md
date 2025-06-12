@@ -42,7 +42,10 @@ CC BY–NC–SA 3.0 IGO
 
 Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
 
-License: (Etalab 2.0)[https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf]
+License: [Etalab 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf)
+
+Attribute with: Ministry of xxx—Original data downloaded from http://www.data.gouv.fr/fr/
+datasets/xxx/, updated on 14 February 2017.
 
 | Column Name | Description |
 | ----------- | ----------- |
