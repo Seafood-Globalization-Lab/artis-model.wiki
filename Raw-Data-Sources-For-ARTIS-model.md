@@ -5,6 +5,11 @@ The ARTIS model relies on multiple external datasets. This page documents each d
 **Description:** 
 > Food and Agriculture Organization of the United Nations Global Fishery Production. "*This dataset covers annual series of total fishery and aquaculture production from 1950. Data cover fish, crustaceans, molluscs, aquatic mammals, other aquatic animals, residues and plants taken for commercial, industrial, recreational and subsistence purposes from inland, brackish and marine waters.*" (FAO Global Fishery production FIproduction_E.html metadata file)
 
+**Cite As**
+> © FAO. 2025. Global Production. In: Fisheries and Aquaculture. [Cited Thursday, June 12th 2025]. 
+
+https://www.fao.org/fishery/en/collection/global_production?lang=en
+
 **Variable Descriptions:** 
 
 | Column Name | Description |
@@ -40,7 +45,8 @@ CC BY–NC–SA 3.0 IGO
 
 > BACI provides data on bilateral trade flows for 200 countries at the product level (5000 products). Products correspond to the "Harmonized System" nomenclature (6 digit code).
 
-Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
+**Cite As:**
+>Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
 
 License: [Etalab 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf)
 
