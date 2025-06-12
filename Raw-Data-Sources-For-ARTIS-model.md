@@ -5,7 +5,7 @@ The ARTIS model relies on multiple external datasets. This page documents each d
 **Description:** 
 > Food and Agriculture Organization of the United Nations Global Fishery Production. "*This dataset covers annual series of total fishery and aquaculture production from 1950. Data cover fish, crustaceans, molluscs, aquatic mammals, other aquatic animals, residues and plants taken for commercial, industrial, recreational and subsistence purposes from inland, brackish and marine waters.*" (FAO Global Fishery production FIproduction_E.html metadata file)
 
-**Cite As**
+**Cite As:**
 > © FAO. 2025. Global Production. In: Fisheries and Aquaculture. [Cited Thursday, June 12th 2025]. 
 
 **License:** 
@@ -28,7 +28,7 @@ CC BY–NC–SA 3.0 IGO
 
 **Description:** 
 
-**Cite As**
+**Cite As:**
 
 **License:** 
 
@@ -41,7 +41,7 @@ CC BY–NC–SA 3.0 IGO
 
 **Description:** 
 
-**Cite As**
+**Cite As:**
 
 **License:** 
 
@@ -54,7 +54,7 @@ CC BY–NC–SA 3.0 IGO
 
 **Description:** 
 
-**Cite As**
+**Cite As:**
 
 **License:** 
 
