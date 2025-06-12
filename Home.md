@@ -1,6 +1,6 @@
 Welcome to the ARTIS wiki! 
 
-These pages serve as the working documentation for the larger ARTIS-verse 🎨🌌 contained within the `Seafood-Globalization-Lab` organization. 
+These pages serve as the working documentation for the larger ARTIS-verse contained within the `Seafood-Globalization-Lab` organization. 
 
 Please check out the [ARTIS Manual](https://seafood-globalization-lab.github.io/artis-manual/) for more information on: 
   - the impetus behind ARTIS, 
