@@ -78,5 +78,7 @@ CC BY–NC–SA 3.0 IGO
 >Ministry of xxx—Original data downloaded from http://www.data.gouv.fr/fr/
 datasets/xxx/, updated on dd Month yyy.
 
+**Data Schema and Descriptions:** 
+
 | Column Name | Description |
 | ----------- | ----------- |
