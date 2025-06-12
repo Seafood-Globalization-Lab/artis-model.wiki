@@ -24,6 +24,20 @@ CC BY–NC–SA 3.0 IGO
 | VALUE | Quantity |
 | STAUS | FAO SDMX statistical symbol |
 
+## Sea Around Us Marine Capture Production
+
+
+**Description:** 
+
+**Cite As:**
+
+**License:** 
+
+**Data Schema and Descriptions:** 
+
+| Column Name | Description |
+| ----------- | ----------- |
+
 ## [BACI International Bilateral Trade](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)
 
 **Description:** 
