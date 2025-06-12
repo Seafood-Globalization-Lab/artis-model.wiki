@@ -36,7 +36,7 @@ CC BY–NC–SA 3.0 IGO
 | Column Name | Description |
 | ----------- | ----------- |
 
-## BACI
+## [BACI International Bilateral Trade](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)
 
 > BACI provides data on bilateral trade flows for 200 countries at the product level (5000 products). Products correspond to the "Harmonized System" nomenclature (6 digit code).
 
