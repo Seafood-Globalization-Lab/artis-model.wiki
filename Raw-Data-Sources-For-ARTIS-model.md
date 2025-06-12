@@ -38,5 +38,11 @@ CC BY–NC–SA 3.0 IGO
 
 ## BACI
 
+> BACI provides data on bilateral trade flows for 200 countries at the product level (5000 products). Products correspond to the "Harmonized System" nomenclature (6 digit code).
+
+Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
+
+License: (Etalab 2.0)[https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf]
+
 | Column Name | Description |
 | ----------- | ----------- |
