@@ -74,7 +74,7 @@ CC BY–NC–SA 3.0 IGO
 **License:** 
 [Etalab 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf)
 
-Attribute with: Ministry of xxx—Original data downloaded from http://www.data.gouv.fr/fr/
+**Attribute with:** Ministry of xxx—Original data downloaded from http://www.data.gouv.fr/fr/
 datasets/xxx/, updated on dd Month yyy.
 
 | Column Name | Description |
