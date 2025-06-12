@@ -37,9 +37,10 @@ CC BY–NC–SA 3.0 IGO
 | Column Name | Description |
 | ----------- | ----------- |
 
-## FishBase
+## [FishBase](https://www.fishbase.org.au/v4)
 
 **Description:** 
+>FishBase is a global biodiversity information system on finfishes. From its initial goal to provide key facts on population dynamics for 200 major commercial species, FishBase has now grown to having a wide range of information on all species currently known in the world: taxonomy, biology, trophic ecology, life history, and uses, as well as historical data reaching back to 250 years.
 
 **Cite As:**
 >Froese, R. and D. Pauly. Editors. 2025. FishBase.
