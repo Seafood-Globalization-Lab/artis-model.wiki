@@ -42,8 +42,12 @@ CC BY–NC–SA 3.0 IGO
 **Description:** 
 
 **Cite As:**
+>Froese, R. and D. Pauly. Editors. 2025. FishBase.
+World Wide Web electronic publication.
+www.fishbase.org, version (04/2025).
 
 **License:** 
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/?ref=chooser-v1)
 
 **Data Schema and Descriptions:** 
 
