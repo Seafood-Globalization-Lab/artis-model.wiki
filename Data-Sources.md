@@ -32,6 +32,7 @@ CC BY–NC–SA 3.0 IGO
 **Cite As:**
 
 **License:** 
+CC BY-NC [https://creativecommons.org/licenses/by-nc/4.0/]
 
 **Data Schema and Descriptions:** 
 
