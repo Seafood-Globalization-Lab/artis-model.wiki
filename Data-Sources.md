@@ -24,15 +24,16 @@ CC BY–NC–SA 3.0 IGO
 | VALUE | Quantity |
 | STAUS | FAO SDMX statistical symbol |
 
-## Sea Around Us Marine Capture Production
-
+## [Sea Around Us Marine Capture Production](https://www.seaaroundus.org/)
 
 **Description:** 
+> The Sea Around Us is a research initiative at the University of British Columbia and the University of Western Australia. By performing catch reconstructions, the program assesses the impact of fisheries on the marine ecosystems of the world and offers mitigating solutions to a range of stakeholders.
 
 **Cite As:**
+> Pauly D., Zeller D., Palomares M.L.D. (Editors), 2020. Sea Around Us Concepts, Design and Data (seaaroundus.org)
 
 **License:** 
-CC BY-NC [https://creativecommons.org/licenses/by-nc/4.0/]
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
 **Data Schema and Descriptions:** 
 
