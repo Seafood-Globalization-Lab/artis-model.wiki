@@ -10,12 +10,14 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 - *FAO* - The Food and Agriculture Organization of the United Nations.
 
 ### `trade` 
-ARTIS trade flows (aka snet) 
+ARTIS trade flows (previously snet) 
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_snet.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
 | Column Name         | R Data Type | Database Data Type | Description / Values |
 |--------------------|-------------|--------------------|----------------------|
+| `year`              | `int`       | `INT`            | Year in which trade took place |
+| `hs_version`               | `chr`      | `VARCHAR(4)`      | Harmonized System (HS) classification version |
 | `source_country_iso3c` | `chr`       | `VARCHAR(7)`      | ISO3c code for the country that produced the specific product (i.e., fishing nation or aquaculture producer) |
 | `exporter_iso3c`    | `chr`       | `VARCHAR(3)`      | ISO3c code for direct exporter country |
 | `importer_iso3c`    | `chr`       | `VARCHAR(3)`      | ISO3c code for direct importer country |
@@ -23,10 +25,9 @@ ARTIS trade flows (aka snet)
 | `sciname`           | `chr`       | `VARCHAR(100)`    | Species/species group name traded under the specific HS product and 6-digit code |
 | `habitat`           | `chr`       | `VARCHAR(100)`    | Habitat in which species/species group was produced: <br> * `marine` - marine organism <br> * `inland` - freshwater organism <br> * `unknown` - unknown habitat |
 | `method`            | `chr`       | `VARCHAR(100)`    | Defines method of production: <br> * `aquaculture` - produced via aquaculture <br> * `capture` - wild caught <br> * `unknown` - unknown production method |
-| `dom_source`        | `chr`       | `VARCHAR(100)`    | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from a source country and then re-exported by another country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
+| `dom_source`        | `chr`       | `VARCHAR(100)`    | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from one country and then exported to another country or back to the original exporting country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
 | `product_weight_t`  | `num`       | `FLOAT`          | Product weight of trade record, in tonnes |
 | `live_weight_t`     | `num`       | `FLOAT`          | Live weight equivalent of trade record, in tonnes |
-| `year`              | `int`       | `INT`            | Year in which trade took place |
 
 
 
@@ -42,15 +43,16 @@ ARTIS consumption estimates from trade.
 | `source_country_iso3c`     | `chr`      | `VARCHAR(7)`      | ISO3c code for the country that produced the specific product (i.e., fishing nation or aquaculture producer) |
 | `exporter_iso3c`           | `chr`      | `VARCHAR(3)`      | ISO3c code for the country that was the final exporter before it arrived at the consuming country |
 | `consumer_iso3c`           | `chr`      | `VARCHAR(3)`      | ISO3c code for the country consuming the species/species group |
+| `consumption_source`         | `chr`      | `VARCHAR(8)`      | Indicator of whether the consumed product is "domestic", "foreign step 1", or "foreign step 2": <br> * `domestic` - a country produced and consumed the aquatic resource without exporting it <br> * `foreign step 1` - the consuming country imported the aquatic resource directly from the producing country <br> * `foreign step 2` - the consuming country imported the aquatic resource from an intermediate exporter |
 | `sciname`                  | `chr`      | `VARCHAR(33)`     | Species/species group name |
 | `sciname_hs_modified`      | `chr`      | `VARCHAR(33)`     | The most resolved version of the species/species group name based on the best taxonomic resolution of the underlying HS code that it was traded under |
 | `habitat`                  | `chr`      | `VARCHAR(7)`      | Habitat in which species/species group was produced: <br> * `marine` - the species produced or caught is a marine organism <br> * `inland` - the species produced or caught is a freshwater organism <br> * `unknown` - the habitat of the species produced or caught is unknown |
 | `method`                   | `chr`      | `VARCHAR(11)`     | Defines method of production: <br> * `aquaculture` - the organism was produced via aquaculture <br> * `capture` - the organism was wild caught <br> * `unknown` - the production method of the organism is unknown |
-| `dom_source`               | `chr`      | `VARCHAR(8)`      | Identifies the source for the export: <br> * `domestic` - "domestic export" produced and exported from the same country <br> * `foreign` -  "foreign export" imported from a source country and then re-exported by another country <br> * `error` - "error export" An export that cannot be explained by domestic or foreign export records nor production records |
-| `consumption_type`         | `chr`      | `VARCHAR(8)`      | Indicator of whether the consumed product is domestic or foreign: <br> * `domestic` - the consuming country is the same as the producing country <br> * `foreign` - the consuming country is different than the producing country |
 | `end_use`                  | `chr`      | `VARCHAR(24)`     | Final end-use classification of the product |
-| `consumption_t`            | `num`      | `FLOAT`           | Live weight equivalent, in tonnes, of species/species group being consumed (per capita thresholded at 100 kg) |
-| `consumption_t_capped`     | `num`      | `FLOAT`           | Live weight equivalent, in tonnes, of species/species group being consumed (no per capita threshold) |
+| `consumption_live_t`            | `num`      | `FLOAT`           | Live weight equivalent, in tonnes, of species/species group being consumed |
+| `consumption_live_t_capped`            | `num`      | `FLOAT`           | Live weight equivalent, in tonnes, of species/species group being consumed (per capita thresholded at 100 kg) |
+| `consumption_percap_live_kg`            | `num`      | `FLOAT`           | Live weight equivalent, in kg, of species/species group being consumed per capita |
+| `consumption_percap_live_kg_capped`            | `num`      | `FLOAT`           | Live weight equivalent, in kg, of species/species group being consumed per capita (per capita thresholded at 100 kg) |
 
 
 ### `production`
