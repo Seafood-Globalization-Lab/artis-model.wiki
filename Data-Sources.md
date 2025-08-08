@@ -24,7 +24,7 @@ CC BY–NC–SA 3.0 IGO
 | VALUE | Quantity |
 | STAUS | FAO SDMX statistical symbol |
 
-## FAO [Population and Employment / Annual population](https://www.fao.org/faostat/en/#data/OA)
+## FAO [Population and Employment / Annual population (All Data)](https://www.fao.org/faostat/en/#data/OA)
 
 **Description:** 
 > The FAOSTAT Population module contains time series data on population, by sex and urban/rural. The series consist of both estimates and projections for different periods as available from the original sources, namely:
