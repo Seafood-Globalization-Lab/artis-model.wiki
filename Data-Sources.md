@@ -24,6 +24,20 @@ CC BY–NC–SA 3.0 IGO
 | VALUE | Quantity |
 | STAUS | FAO SDMX statistical symbol |
 
+## FAO [Population and Employment / Annual population](https://www.fao.org/faostat/en/#data/OA)
+
+**Description:** 
+> The FAOSTAT Population module contains time series data on population, by sex and urban/rural. The series consist of both estimates and projections for different periods as available from the original sources, namely:
+1. Population data refers to the World Population Prospects: The 2019 Revision from the UN Population Division.
+2. Urban/rural population data refers to the World Urbanization Prospects: The 2018 Revision from the UN Population Division.
+
+**Cite As:**
+
+**License:** 
+CC BY–NC–SA 3.0 IGO
+
+**Data Schema and Descriptions:** 
+
 ## [Sea Around Us Marine Capture Production](https://www.seaaroundus.org/)
 
 **Description:** 
