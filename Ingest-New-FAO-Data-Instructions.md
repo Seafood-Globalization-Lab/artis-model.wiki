@@ -45,8 +45,8 @@ model_inputs_raw/
 ├── TaxonFunctionalCommercial_Clean.csv
 ├── owid_regions.csv
 ├── All_HS_Codes.csv
-├── EUMOFA_compiled.csv
-└── seafood_conversion_factors.csv
+├── EUMOFA_compiled.csv (`compile_cf()`)
+└── seafood_conversion_factors.csv (`compile_cf()`)
 ```
 
 
