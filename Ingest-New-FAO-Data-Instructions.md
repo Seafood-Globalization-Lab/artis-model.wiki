@@ -39,6 +39,10 @@ model_inputs_raw/
 ├── fishbase_sealifebase_<yyyymmdd>/
 ├── GlobalProduction_<yyyy>.<version>/
 ├── Population_E_All_Data/
+├── SAU_Production_Data.csv
+├── sau_species.csv
+├── SAUProductionSpecies.csv
+├── TaxonFunctionalCommercial_Clean.csv
 ├── owid_regions.csv
 ├── All_HS_Codes.csv
 ├── EUMOFA_compiled.csv
