@@ -135,3 +135,23 @@ www.fishbase.org, version (04/2025).
 
 | Column Name | Description |
 | ----------- | ----------- |
+
+## EUMOFA - European Market Observatory for
+Fisheries and Aquaculture Products
+
+**Description:** 
+
+> The European Market Observatory for fisheries and aquaculture products (EUMOFA) is a market intelligence tool on the European Union fisheries and aquaculture sector, developed by the European Commission. It aims to increase market transparency and efficiency, analyses EU markets dynamics, and supports business decisions and policy-making.
+>
+>EUMOFA enables direct monitoring of volumes, values and prices of fisheries and aquaculture products, from the first sale to retail stage, including imports and exports. Data are collected from EU countries, the Faroe Islands, Iceland, Norway, the United Kingdom and from EU institutions
+
+[Bulk download for "Yearly-Processing" Data](https://eumofa.eu/bulk-download)
+
+**Cite As:**
+
+**License:** 
+
+**Data Schema and Descriptions:** 
+
+| Column Name | Description |
+| ----------- | ----------- |
