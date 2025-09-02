@@ -136,8 +136,7 @@ www.fishbase.org, version (04/2025).
 | Column Name | Description |
 | ----------- | ----------- |
 
-## EUMOFA - European Market Observatory for
-Fisheries and Aquaculture Products
+## EUMOFA - European Market Observatory for Fisheries and Aquaculture Products
 
 **Description:** 
 
