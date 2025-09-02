@@ -147,6 +147,8 @@ Fisheries and Aquaculture Products
 
 [Bulk download for "Yearly-Processing" Data](https://eumofa.eu/bulk-download)
 
+Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw/EUMOFA_compiled.csv`. This is AM's best guess 2025-08, compilation script is unknown. v1.1.0 file version runs from 2001-2018. The latest download is 2010-2023. 
+
 **Cite As:**
 
 **License:** 
