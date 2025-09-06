@@ -46,6 +46,7 @@ Instructions in `R/classify_prod_dat.R` that need clarification:
 
 - check for new territories/countries 
 - check for name changes in territories/countries as these may require modifications to the standardize countries code.
+- Check for NAs 
 
 
 
