@@ -74,7 +74,7 @@ datasets/xxx/, updated on dd Month yyy.
 | Column Name | Description |
 | ----------- | ----------- |
 
-## UN Comtrade
+## UN Commtrade
 
 **Description:** 
 
