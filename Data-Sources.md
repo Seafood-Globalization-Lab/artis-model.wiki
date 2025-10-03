@@ -1,4 +1,4 @@
-The ARTIS model relies on multiple external datasets. This page documents each data source.
+The ARTIS model relies on multiple external datasets. This page documents each data source ingested into the model.
 
 ## FAO [GLOBAL FISHERY PRODUCTION  (1950 - 2022)](https://www.fao.org/fishery/en/collection/global_production?lang=en)
 
