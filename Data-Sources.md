@@ -154,7 +154,6 @@ baci_raw/
 │   └── [CSV files by year ...]
 └── BACI_HS96_V202501/
     └── [CSV files by year ...]
-
 ```
 
 ## UN Commtrade
@@ -165,6 +164,9 @@ baci_raw/
 
 ### License: 
 
+### Access:
+
+[`Seafood-Globalization-Lab/UN_commtrade_data_pipeline`](https://github.com/Seafood-Globalization-Lab/UN_commtrade_data_pipeline) repository through the API.
 
 ## [FishBase](https://www.fishbase.org.au/v4)
 
