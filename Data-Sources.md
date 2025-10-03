@@ -1,7 +1,5 @@
 The ARTIS model relies on multiple external datasets. This page documents each data source ingested into the model.
 
-# Data Used by ARTIS
-
 ## FAO [GLOBAL FISHERY PRODUCTION  (1950 - 2023)](https://www.fao.org/fishery/en/collection/global_production?lang=en)
 
 **Description:**  
@@ -216,6 +214,9 @@ Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw
 
 ## UN Comtrade
 
+> [!NOTE] 
+> UN Comtrade is not used in the base ARTIS model, it is used for specific post-model analysis purposes.
+
 **Description:**  
 > The UN COMTRADE Database is maintained by the DESA/UN Statistics Division. It provides detailed import and export statistics for goods and services reported by the statistical authorities of nearly 200 countries and areas since 1962. With tens of billions of data points, it is regarded as the most comprehensive online trade database. Users can access information on imports and exports of goods and services. 
 
@@ -237,6 +238,9 @@ FIXIT: Add files after our next data pull.
 # Not Currently Used in ARTIS
 
 ## [WoRMS World Registry of Marine Species](https://www.marinespecies.org/)
+
+> [!NOTE] 
+> WoRMS is not currently used in ARTIS.
 
 **Description:**  
 > The aim of a World Register of Marine Species (WoRMS) is to provide an authoritative and comprehensive list of names of marine organisms, including information on synonymy. While the highest priority goes to valid names, other names in use are included so that this register can serve as a guide to interpret taxonomic literature.  
