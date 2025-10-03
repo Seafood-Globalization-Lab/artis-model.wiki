@@ -108,17 +108,54 @@ SAUProduction_Data.csv
 Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
 ```
 
+### Access
+Download from public website.
+
 ### License: 
 [`Etalab 2.0`](https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf)
 
-### Attribute with: 
->Ministry of xxx—Original data downloaded from http://www.data.gouv.fr/fr/
-datasets/xxx/, updated on dd Month yyy.
+### Included Files: 
 
-### Data Schema and Descriptions: 
+```bash
+baci_raw/
+├── BACI_HS02_V202501/
+│   ├── BACI_HS02_Y2002_V202501.csv
+│   ├── BACI_HS02_Y2003_V202501.csv
+│   ├── BACI_HS02_Y2004_V202501.csv
+│   ├── BACI_HS02_Y2005_V202501.csv
+│   ├── BACI_HS02_Y2006_V202501.csv
+│   ├── BACI_HS02_Y2007_V202501.csv
+│   ├── BACI_HS02_Y2008_V202501.csv
+│   ├── BACI_HS02_Y2009_V202501.csv
+│   ├── BACI_HS02_Y2010_V202501.csv
+│   ├── BACI_HS02_Y2011_V202501.csv
+│   ├── BACI_HS02_Y2012_V202501.csv
+│   ├── BACI_HS02_Y2013_V202501.csv
+│   ├── BACI_HS02_Y2014_V202501.csv
+│   ├── BACI_HS02_Y2015_V202501.csv
+│   ├── BACI_HS02_Y2016_V202501.csv
+│   ├── BACI_HS02_Y2017_V202501.csv
+│   ├── BACI_HS02_Y2018_V202501.csv
+│   ├── BACI_HS02_Y2019_V202501.csv
+│   ├── BACI_HS02_Y2020_V202501.csv
+│   ├── BACI_HS02_Y2021_V202501.csv
+│   ├── BACI_HS02_Y2022_V202501.csv
+│   ├── BACI_HS02_Y2023_V202501.csv
+│   ├── country_codes_V202501.csv
+│   ├── product_codes_HS02_V202501.csv
+│   └── Readme.txt
+├── BACI_HS07_V202501/
+│   └── [CSV files by year ...]
+├── BACI_HS12_V202501/
+│   └── [CSV files by year ...]
+├── BACI_HS17_V202501/
+│   └── [CSV files by year ...]
+├── BACI_HS22_V202501/
+│   └── [CSV files by year ...]
+└── BACI_HS96_V202501/
+    └── [CSV files by year ...]
 
-| Column Name | Description |
-| ----------- | ----------- |
+```
 
 ## UN Commtrade
 
