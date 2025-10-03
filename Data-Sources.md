@@ -43,58 +43,6 @@ GlobalProduction_2025.10/
 └── ReadMe.txt
 ```
 
-## FAO [Population and Employment / Annual population (All Data)](https://www.fao.org/faostat/en/#data/OA)
-
-**Description:**  
-> The FAOSTAT Population module contains time series data on population, by sex and urban/rural. The series consist of both estimates and projections for different periods as available from the original sources, namely:  
->1. Population data refers to the World Population Prospects: The 2019 Revision from the UN Population Division.  
->2. Urban/rural population data refers to the World Urbanization Prospects: The 2018 Revision from the UN Population Division.  
-
-**Cite As:**  
-```
-FAO. December 31, 2024. FAOSTAT: Annual Population. [Accessed on 25 August 2025]. https://www.fao.org/faostat/en/#data/QC. Licence: CC-BY-4.0.
-```
-
-**License:**  
-`CC BY–NC–SA 3.0 IGO`
-
-**Access**  
-Download directly from public website.
-
-**Included Files:**  
-```bash
-Population_E_ALL_data/
-├── Population_E_All_Data_NOFLAG.csv
-├── Population_E_All_Data.csv
-├── Population_E_AreaCodes.csv
-├── Population_E_Elements.csv
-├── Population_E_Flags.csv
-└── Population_E_ItemCodes.csv
-```
-
-## [Sea Around Us Marine Capture Production](https://www.seaaroundus.org/)
-
-**Description:**  
-> The Sea Around Us is a research initiative at the University of British Columbia and the University of Western Australia. By performing catch reconstructions, the program assesses the impact of fisheries on the marine ecosystems of the world and offers mitigating solutions to a range of stakeholders.
-
-**Cite As:**  
-```
-Pauly D., Zeller D., Palomares M.L.D. (Editors), 2020. Sea Around Us Concepts, Design and Data (seaaroundus.org)
-```
-
-**License:**  
-[`CC BY-NC 4.0`](https://creativecommons.org/licenses/by-nc/4.0/)
-
-**Access**  
-Request data from maintainers.
-
-**Included Files:**  
-```bash
-SAU_Production_Data.csv
-sau_species.csv
-SAUProduction_Data.csv
-```
-
 ## [BACI International Bilateral Trade](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)
 
 **Description:**  
@@ -152,25 +100,60 @@ baci_raw/
     └── [CSV files by year ...]
 ```
 
-## UN Comtrade
+## [Sea Around Us Marine Capture Production](https://www.seaaroundus.org/)
 
 **Description:**  
-> The UN COMTRADE Database is maintained by the DESA/UN Statistics Division. It provides detailed import and export statistics for goods and services reported by the statistical authorities of nearly 200 countries and areas since 1962. With tens of billions of data points, it is regarded as the most comprehensive online trade database. Users can access information on imports and exports of goods and services. 
+> The Sea Around Us is a research initiative at the University of British Columbia and the University of Western Australia. By performing catch reconstructions, the program assesses the impact of fisheries on the marine ecosystems of the world and offers mitigating solutions to a range of stakeholders.
+
+> [!NOTE]  
+> SAU is only used in the "ARTIS SAU" version (default is "ARTIS FAO"). In the "ARTIS SAU" version SAU production replaced FAO marine capture data.
 
 **Cite As:**  
 ```
-United Nations Statistics Division (UNSD) of the Department of Economic and Social Affairs (UNDESA). (2024). UN Comtrade Database. https://comtradeplus.un.org/.
+Pauly D., Zeller D., Palomares M.L.D. (Editors), 2020. Sea Around Us Concepts, Design and Data (seaaroundus.org)
 ```
 
 **License:**  
-[License Agreement](https://comtrade.un.org/licenseagreement.html)  
-- [Policy on use and re-dissemination](https://uncomtrade.org/docs/policy-on-use-and-re-dissemination/)
+[`CC BY-NC 4.0`](https://creativecommons.org/licenses/by-nc/4.0/)
 
-**Access:**  
-[`Seafood-Globalization-Lab/UN_comtrade_data_pipeline`](https://github.com/Seafood-Globalization-Lab/UN_comtrade_data_pipeline) repository through the API with paid credentials.
+**Access**  
+Request data from maintainers.
 
 **Included Files:**  
-FIXIT: Add files after our next data pull.
+```bash
+SAU_Production_Data.csv
+sau_species.csv
+SAUProduction_Data.csv
+```
+
+## FAO [Population and Employment / Annual population (All Data)](https://www.fao.org/faostat/en/#data/OA)
+
+**Description:**  
+> The FAOSTAT Population module contains time series data on population, by sex and urban/rural. The series consist of both estimates and projections for different periods as available from the original sources, namely:  
+>1. Population data refers to the World Population Prospects: The 2019 Revision from the UN Population Division.  
+>2. Urban/rural population data refers to the World Urbanization Prospects: The 2018 Revision from the UN Population Division.  
+
+**Cite As:**  
+```
+FAO. December 31, 2024. FAOSTAT: Annual Population. [Accessed on 25 August 2025]. https://www.fao.org/faostat/en/#data/QC. Licence: CC-BY-4.0.
+```
+
+**License:**  
+`CC BY–NC–SA 3.0 IGO`
+
+**Access**  
+Download directly from public website.
+
+**Included Files:**  
+```bash
+Population_E_ALL_data/
+├── Population_E_All_Data_NOFLAG.csv
+├── Population_E_All_Data.csv
+├── Population_E_AreaCodes.csv
+├── Population_E_Elements.csv
+├── Population_E_Flags.csv
+└── Population_E_ItemCodes.csv
+```
 
 ## [FishBase](https://www.fishbase.org.au/v4) & [Sealifebase](https://sealifebase.se)
 
@@ -214,6 +197,43 @@ fishbase_sealifebase_[yyyymmdd]/
 └── slb_taxa_info.csv
 ```
 
+## EUMOFA - European Market Observatory for Fisheries and Aquaculture Products
+
+**Description:**  
+> The European Market Observatory for fisheries and aquaculture products (EUMOFA) is a market intelligence tool on the European Union fisheries and aquaculture sector, developed by the European Commission. It aims to increase market transparency and efficiency, analyses EU markets dynamics, and supports business decisions and policy-making.  
+>  
+> EUMOFA enables direct monitoring of volumes, values and prices of fisheries and aquaculture products, from the first sale to retail stage, including imports and exports. Data are collected from EU countries, the Faroe Islands, Iceland, Norway, the United Kingdom and from EU institutions  
+
+[Bulk download for "Yearly-Processing" Data](https://eumofa.eu/bulk-download)  
+
+Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw/EUMOFA_compiled.csv`. This is AM's best guess 2025-08, compilation script is unknown. v1.1.0 file version runs from 2001-2018. The latest download is 2010-2023. 
+
+**Cite As:**  
+
+**License:**  
+
+## UN Comtrade
+
+**Description:**  
+> The UN COMTRADE Database is maintained by the DESA/UN Statistics Division. It provides detailed import and export statistics for goods and services reported by the statistical authorities of nearly 200 countries and areas since 1962. With tens of billions of data points, it is regarded as the most comprehensive online trade database. Users can access information on imports and exports of goods and services. 
+
+**Cite As:**  
+```
+United Nations Statistics Division (UNSD) of the Department of Economic and Social Affairs (UNDESA). (2024). UN Comtrade Database. https://comtradeplus.un.org/.
+```
+
+**License:**  
+[License Agreement](https://comtrade.un.org/licenseagreement.html)  
+- [Policy on use and re-dissemination](https://uncomtrade.org/docs/policy-on-use-and-re-dissemination/)
+
+**Access:**  
+[`Seafood-Globalization-Lab/UN_comtrade_data_pipeline`](https://github.com/Seafood-Globalization-Lab/UN_comtrade_data_pipeline) repository through the API with paid credentials.
+
+**Included Files:**  
+FIXIT: Add files after our next data pull.
+
+# Not Currently Used in ARTIS
+
 ## [WoRMS World Registry of Marine Species](https://www.marinespecies.org/)
 
 **Description:**  
@@ -229,17 +249,3 @@ fishbase_sealifebase_[yyyymmdd]/
 **License:**  
 [`CC BY 4.0`](https://creativecommons.org/licenses/by/4.0/)
 
-## EUMOFA - European Market Observatory for Fisheries and Aquaculture Products
-
-**Description:**  
-> The European Market Observatory for fisheries and aquaculture products (EUMOFA) is a market intelligence tool on the European Union fisheries and aquaculture sector, developed by the European Commission. It aims to increase market transparency and efficiency, analyses EU markets dynamics, and supports business decisions and policy-making.  
->  
-> EUMOFA enables direct monitoring of volumes, values and prices of fisheries and aquaculture products, from the first sale to retail stage, including imports and exports. Data are collected from EU countries, the Faroe Islands, Iceland, Norway, the United Kingdom and from EU institutions  
-
-[Bulk download for "Yearly-Processing" Data](https://eumofa.eu/bulk-download)  
-
-Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw/EUMOFA_compiled.csv`. This is AM's best guess 2025-08, compilation script is unknown. v1.1.0 file version runs from 2001-2018. The latest download is 2010-2023. 
-
-**Cite As:**  
-
-**License:**  
