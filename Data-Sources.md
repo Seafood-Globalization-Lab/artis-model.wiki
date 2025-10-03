@@ -156,17 +156,24 @@ baci_raw/
     └── [CSV files by year ...]
 ```
 
-## UN Commtrade
+## UN Comtrade
 
 ### Description: 
+> The UN COMTRADE Database is maintained by the DESA/UN Statistics Division. It provides detailed import and export statistics for goods and services reported by the statistical authorities of nearly 200 countries and areas since 1962. With tens of billions of data points, it is regarded as the most comprehensive online trade database. Users can access information on imports and exports of goods and services. 
 
 ### Cite As:
+```
+United Nations Statistics Division (UNSD) of the Department of Economic and Social Affairs (UNDESA). (2024). UN Comtrade Database. https://comtradeplus.un.org/.
+```
 
 ### License: 
 
+[License Agreement](https://comtrade.un.org/licenseagreement.html)
+- [Policy on use and re-dissemination](https://uncomtrade.org/docs/policy-on-use-and-re-dissemination/)
+
 ### Access:
 
-[`Seafood-Globalization-Lab/UN_commtrade_data_pipeline`](https://github.com/Seafood-Globalization-Lab/UN_commtrade_data_pipeline) repository through the API.
+[`Seafood-Globalization-Lab/UN_comtrade_data_pipeline`](https://github.com/Seafood-Globalization-Lab/UN_comtrade_data_pipeline) repository through the API with paid credentials.
 
 ## [FishBase](https://www.fishbase.org.au/v4)
 
