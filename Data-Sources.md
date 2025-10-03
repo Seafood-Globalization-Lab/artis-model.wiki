@@ -102,11 +102,11 @@ baci_raw/
 
 ## [Sea Around Us Marine Capture Production](https://www.seaaroundus.org/)
 
-**Description:**  
-> The Sea Around Us is a research initiative at the University of British Columbia and the University of Western Australia. By performing catch reconstructions, the program assesses the impact of fisheries on the marine ecosystems of the world and offers mitigating solutions to a range of stakeholders.
-
 > [!NOTE]  
 > SAU is only used in the "ARTIS SAU" version (default is "ARTIS FAO"). In the "ARTIS SAU" version SAU production replaced FAO marine capture data.
+
+**Description:**  
+> The Sea Around Us is a research initiative at the University of British Columbia and the University of Western Australia. By performing catch reconstructions, the program assesses the impact of fisheries on the marine ecosystems of the world and offers mitigating solutions to a range of stakeholders.
 
 **Cite As:**  
 ```
@@ -211,11 +211,15 @@ Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw
 **Cite As:**  
 
 **License:**  
+`[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)`
+
+**Included Files:**  
+```bash
+EUMOFA_compiled.csv
+EUMOFA_Yearly_Processing.csv
+```
 
 ## UN Comtrade
-
-> [!NOTE] 
-> UN Comtrade is not used in the base ARTIS model, it is used for specific post-model analysis purposes.
 
 **Description:**  
 > The UN COMTRADE Database is maintained by the DESA/UN Statistics Division. It provides detailed import and export statistics for goods and services reported by the statistical authorities of nearly 200 countries and areas since 1962. With tens of billions of data points, it is regarded as the most comprehensive online trade database. Users can access information on imports and exports of goods and services. 
@@ -233,9 +237,11 @@ United Nations Statistics Division (UNSD) of the Department of Economic and Soci
 [`Seafood-Globalization-Lab/UN_comtrade_data_pipeline`](https://github.com/Seafood-Globalization-Lab/UN_comtrade_data_pipeline) repository through the API with paid credentials.
 
 **Included Files:**  
-FIXIT: Add files after our next data pull.
+FIXIT: Verify this is true -AM 2025-10-03
 
-# Not Currently Used in ARTIS
+```
+ALL_HS_Codes.csv
+```
 
 ## [WoRMS World Registry of Marine Species](https://www.marinespecies.org/)
 
