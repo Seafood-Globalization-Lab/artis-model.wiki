@@ -11,6 +11,8 @@ git checkout develop
 git pull
 git checkout develop-data-ingest-v3.0
 ```
+- [ ]
+- [ ]  
 
 4. Copy and create new `rebuild_fao_[yyyy].R` function
 ```zsh
