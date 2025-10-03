@@ -211,7 +211,7 @@ Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw
 **Cite As:**  
 
 **License:**  
-`[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)`
+[`CC BY 4.0`](https://creativecommons.org/licenses/by/4.0/)
 
 **Included Files:**  
 ```bash
@@ -261,3 +261,9 @@ ALL_HS_Codes.csv
 **License:**  
 [`CC BY 4.0`](https://creativecommons.org/licenses/by/4.0/)
 
+# Need Source Verification
+
+```
+seafood_conversion_factors.csv
+TaxonFunctionalCommercial_Clean.csv
+```
