@@ -11,6 +11,10 @@ The ARTIS model relies on multiple external datasets. This page documents each d
 **License:** 
 CC BY–NC–SA 3.0 IGO
 
+**Access**
+
+Download directly from public website.
+
 **Included Files:** 
 
 ```bash
@@ -51,6 +55,10 @@ GlobalProduction_2025.10/
 **License:** 
 CC BY–NC–SA 3.0 IGO
 
+**Access**
+
+Download directly from public website.
+
 **Included Files:** 
 
 ```bash
@@ -74,10 +82,16 @@ Population_E_ALL_data/
 **License:** 
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
-**Data Schema and Descriptions:** 
+**Access**
 
-| Column Name | Description |
-| ----------- | ----------- |
+Request data from maintainers.
+
+**Included Files:** 
+
+```bash
+SAU_Production_Data.csv
+sau_species.csv
+```
 
 ## [BACI International Bilateral Trade](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37)
 
