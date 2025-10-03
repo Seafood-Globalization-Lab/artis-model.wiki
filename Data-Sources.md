@@ -11,6 +11,35 @@ The ARTIS model relies on multiple external datasets. This page documents each d
 **License:** 
 CC BY–NC–SA 3.0 IGO
 
+**Included Files:** 
+
+```bash
+GlobalProduction_2025.10/
+├── CL_FI_COUNTRY_GROUPS.csv
+├── CL_FI_PRODUCTION_SOURCE_DET.csv
+├── CL_FI_SPECIES_GROUPS.csv
+├── CL_FI_SYMBOL_SDMX.csv
+├── CL_FI_WATERAREA_GROUPS.csv
+├── CL_History.txt
+├── CL_Index.txt
+├── DSD_FI_PRODUCTION.xlsx
+├── FIproduction_E.html
+├── FIproduction_F.html
+├── FIproduction_S.html
+├── FSJ_UNIT.csv
+├── Global_production_quantity.csv
+├── ISSCAAP.pdf
+├── MAP.jpg
+├── NOTES_AQUACULTURE_COUNTRY_En.html
+├── NOTES_AQUACULTURE_COUNTRY_Es.html
+├── NOTES_AQUACULTURE_COUNTRY_Fr.html
+├── NOTES_CAPTURE_COUNTRY_En.html
+├── NOTES_CAPTURE_COUNTRY_Es.html
+├── NOTES_CAPTURE_COUNTRY_Fr.html
+└── ReadMe.txt
+```
+
+
 **Data Schema and Descriptions:** 
 
 | Column Name | Description |
