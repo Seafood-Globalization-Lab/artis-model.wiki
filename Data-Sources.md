@@ -39,20 +39,6 @@ GlobalProduction_2025.10/
 └── ReadMe.txt
 ```
 
-
-**Data Schema and Descriptions:** 
-
-| Column Name | Description |
-| ----------- | ----------- |
-| COUNTRY.UN_CODE | Country or territory |
-| AREA.CODE | FAO major fishing area |
-| PRODUCTION_SOURCE_DET.CODE | Production source |
-| SPECIES.ALPHA_3_CODE | ASFIS species list |
-| PERIOD | Year |
-| MEASURE | Unit |
-| VALUE | Quantity |
-| STAUS | FAO SDMX statistical symbol |
-
 ## FAO [Population and Employment / Annual population (All Data)](https://www.fao.org/faostat/en/#data/OA)
 
 **Description:** 
@@ -65,7 +51,17 @@ GlobalProduction_2025.10/
 **License:** 
 CC BY–NC–SA 3.0 IGO
 
-**Data Schema and Descriptions:** 
+**Included Files:** 
+
+```bash
+Population_E_ALL_data/
+├── Population_E_All_Data_NOFLAG.csv
+├── Population_E_All_Data.csv
+├── Population_E_AreaCodes.csv
+├── Population_E_Elements.csv
+├── Population_E_Flags.csv
+└── Population_E_ItemCodes.csv
+```
 
 ## [Sea Around Us Marine Capture Production](https://www.seaaroundus.org/)
 
