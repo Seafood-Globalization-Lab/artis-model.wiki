@@ -9,7 +9,7 @@ The ARTIS model outputs a series of tables that make up the ARTIS database. Thes
 
 - *FAO* - The Food and Agriculture Organization of the United Nations.
 
-### `trade` 
+## `trade` 
 ARTIS trade flows (previously snet) 
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_snet.sql) in `Seafood-Globalization-Lab/artis-database` repo 
@@ -31,7 +31,7 @@ ARTIS trade flows (previously snet)
 
 
 
-### `consumption`  
+## `consumption`  
 ARTIS consumption estimates from trade.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_complete_consumption.sql) in `Seafood-Globalization-Lab/artis-database` repo 
@@ -55,7 +55,7 @@ ARTIS consumption estimates from trade.
 | `consumption_percap_live_kg_capped`            | `num`      | `FLOAT`           | Live weight equivalent, in kg, of species/species group being consumed per capita (per capita thresholded at 100 kg) |
 
 
-### `production`
+## `production`
 
 Cleaned and standardized FAO production records for all countries in ARTIS for 1996 - 2020.
 
@@ -71,7 +71,7 @@ Cleaned and standardized FAO production records for all countries in ARTIS for 1
 | `year`          | `int`      | `INTEGER`         | Year species was produced |
 
 
-### `production_sau` 
+## `production_sau` 
 Cleaned and standardized SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_sau_production.sql) in `Seafood-Globalization-Lab/artis-database` repo 
@@ -88,7 +88,7 @@ Cleaned and standardized SAU production records for all countries in ARTIS for 1
 | `live_weight_t`      | `num`      | `FLOAT`           | Live weight in tonnes                              |
 
 
-### `baci` 
+## `baci` 
 Cleaned and standardized BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_baci.sql) in `Seafood-Globalization-Lab/artis-database` repo 
@@ -103,7 +103,7 @@ Cleaned and standardized BACI bilateral trade records for all countries in ARTIS
 | `year`             | `int`      | `INTEGER`         | Year trade occurred                                     |
 
 
-### `code_max_resolved_taxa`
+## `code_max_resolved_taxa`
 This is a conversion table to resolve a scientific name from higher order taxa (family, order, class etc) to a more specific species based on the HS product and HS version used.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_code_max_resolved_taxa.sql) in `Seafood-Globalization-Lab/artis-database` repo 
@@ -116,7 +116,7 @@ This is a conversion table to resolve a scientific name from higher order taxa (
 | `sciname_hs_modified` | `chr`      | `VARCHAR(100)`    | More specific/resolved scientific name given HS version and HS product |
 
 
-### `countries` 
+## `countries` 
 Attribute data about countries that contains key identifiers and classifications for each country.
 
 
@@ -130,7 +130,7 @@ Attribute data about countries that contains key identifiers and classifications
 | `continent`    | `chr`      | `VARCHAR(100)`    | Country's continent as defined by R countrycode package |
 
 
-### `products`  
+## `products`  
 Attribute data describing the characteristics of seafood products identified by their HS 6-digit codes. This table helps classify products based on their form, state, and description for use in the ARTIS database.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_products.sql) in `Seafood-Globalization-Lab/artis-database` repo 
