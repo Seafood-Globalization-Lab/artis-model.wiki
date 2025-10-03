@@ -6,10 +6,12 @@ The ARTIS model relies on multiple external datasets. This page documents each d
 > Food and Agriculture Organization of the United Nations Global Fishery Production. "*This dataset covers annual series of total fishery and aquaculture production from 1950. Data cover fish, crustaceans, molluscs, aquatic mammals, other aquatic animals, residues and plants taken for commercial, industrial, recreational and subsistence purposes from inland, brackish and marine waters.*" (FAO Global Fishery production FIproduction_E.html metadata file)
 
 ### Cite As:
-> © FAO. 2025. Global Production. In: Fisheries and Aquaculture. [Cited Thursday, June 12th 2025]. 
+```
+© FAO. 2025. Global Production. In: Fisheries and Aquaculture. [Cited Thursday, June 12th 2025]. 
+```
 
 ### License:
-CC BY–NC–SA 3.0 IGO
+`CC BY–NC–SA 3.0 IGO`
 
 ### Access
 Download directly from public website.
@@ -50,12 +52,14 @@ GlobalProduction_2025.10/
 >2. Urban/rural population data refers to the World Urbanization Prospects: The 2018 Revision from the UN Population Division.
 
 ### Cite As:
+```
+FAO. December 31, 2024. FAOSTAT: Annual Population. [Accessed on 25 August 2025]. https://www.fao.org/faostat/en/#data/QC. Licence: CC-BY-4.0.
+```
 
 ### License: 
-CC BY–NC–SA 3.0 IGO
+`CC BY–NC–SA 3.0 IGO`
 
 ### Access
-
 Download directly from public website.
 
 ### Included Files: 
@@ -76,13 +80,14 @@ Population_E_ALL_data/
 > The Sea Around Us is a research initiative at the University of British Columbia and the University of Western Australia. By performing catch reconstructions, the program assesses the impact of fisheries on the marine ecosystems of the world and offers mitigating solutions to a range of stakeholders.
 
 ### Cite As:
-> Pauly D., Zeller D., Palomares M.L.D. (Editors), 2020. Sea Around Us Concepts, Design and Data (seaaroundus.org)
+```
+Pauly D., Zeller D., Palomares M.L.D. (Editors), 2020. Sea Around Us Concepts, Design and Data (seaaroundus.org)
+```
 
 ### License: 
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+[`CC BY-NC 4.0`](https://creativecommons.org/licenses/by-nc/4.0/)
 
 ### Access
-
 Request data from maintainers.
 
 ### Included Files: 
@@ -99,10 +104,12 @@ SAUProduction_Data.csv
 > BACI provides data on bilateral trade flows for 200 countries at the product level (5000 products). Products correspond to the "Harmonized System" nomenclature (6 digit code).
 
 ### Cite As:
->Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
+```
+Gaulier, Guillaume, and Soledad Zignago. "Baci: international trade database at the product-level (the 1994-2007 version)." (2010).
+```
 
 ### License: 
-[Etalab 2.0](https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf)
+[`Etalab 2.0`](https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf)
 
 ### Attribute with: 
 >Ministry of xxx—Original data downloaded from http://www.data.gouv.fr/fr/
@@ -128,12 +135,14 @@ datasets/xxx/, updated on dd Month yyy.
 >FishBase is a global biodiversity information system on finfishes. From its initial goal to provide key facts on population dynamics for 200 major commercial species, FishBase has now grown to having a wide range of information on all species currently known in the world: taxonomy, biology, trophic ecology, life history, and uses, as well as historical data reaching back to 250 years.
 
 ### Cite As:
->Froese, R. and D. Pauly. Editors. 2025. FishBase.
+```
+Froese, R. and D. Pauly. Editors. 2025. FishBase.
 World Wide Web electronic publication.
 www.fishbase.org, version (04/2025).
+```
 
 ### License: 
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/?ref=chooser-v1)
+[`CC BY-NC 4.0`](https://creativecommons.org/licenses/by-nc/4.0/?ref=chooser-v1)
 
 ## SealifeBase
 
@@ -152,10 +161,12 @@ www.fishbase.org, version (04/2025).
 >The content of WoRMS is controlled by taxonomic and thematic experts, not by database managers. WoRMS has an editorial management system where each taxonomic group is represented by an expert who has the authority over the content, and is responsible for controlling the quality of the information. Each of these main taxonomic editors can invite several specialists of smaller groups within their area of responsibility to join them. 
 
 ### Cite As:
->[WoRMS Editorial Board](https://www.marinespecies.org/aphia.php?p=popup&name=citation) (2025). World Register of Marine Species. Available from https://www.marinespecies.org at VLIZ. Accessed 2025-06-12. doi:10.14284/170
+```
+[WoRMS Editorial Board](https://www.marinespecies.org/aphia.php?p=popup&name=citation) (2025). World Register of Marine Species. Available from https://www.marinespecies.org at VLIZ. Accessed 2025-06-12. doi:10.14284/170
+```
 
 ### License: 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+[`CC BY 4.0`](https://creativecommons.org/licenses/by/4.0/)
 
 ## EUMOFA - European Market Observatory for Fisheries and Aquaculture Products
 
