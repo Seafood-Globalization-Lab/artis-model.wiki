@@ -57,7 +57,7 @@ ARTIS consumption estimates from trade.
 
 ### `production`
 
-FAO production records for all countries in ARTIS for 1996 - 2020.
+Cleaned and standardized FAO production records for all countries in ARTIS for 1996 - 2020.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_production.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
@@ -72,7 +72,7 @@ FAO production records for all countries in ARTIS for 1996 - 2020.
 
 
 ### `production_sau` 
-All SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
+Cleaned and standardized SAU production records for all countries in ARTIS for 1996 - 2019. Note all production is marine capture.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_sau_production.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
@@ -89,7 +89,7 @@ All SAU production records for all countries in ARTIS for 1996 - 2019. Note all 
 
 
 ### `baci` 
-BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
+Cleaned and standardized BACI bilateral trade records for all countries in ARTIS for 1996 - 2020.
 
 [SQL table schema](https://github.com/Seafood-Globalization-Lab/artis-database/blob/92a07e5c266ed8c42f019be1f7039f8dc520af90/create_sql_tables/create_baci.sql) in `Seafood-Globalization-Lab/artis-database` repo 
 
