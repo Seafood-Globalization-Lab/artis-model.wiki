@@ -172,28 +172,47 @@ United Nations Statistics Division (UNSD) of the Department of Economic and Soci
 **Included Files:**  
 FIXIT: Add files after our next data pull.
 
-## [FishBase](https://www.fishbase.org.au/v4)
+## [FishBase](https://www.fishbase.org.au/v4) & [Sealifebase](https://sealifebase.se)
 
 **Description:**  
 > FishBase is a global biodiversity information system on finfishes. From its initial goal to provide key facts on population dynamics for 200 major commercial species, FishBase has now grown to having a wide range of information on all species currently known in the world: taxonomy, biology, trophic ecology, life history, and uses, as well as historical data reaching back to 250 years.
 
+> The long-term goal of this project [Sealifebase] is to create and maintain a FishBase-like information system for all non-fish marine organisms, ca. 400,000 spp. Of these, marine organisms (about 240,000 spp) are the target of the current project phase. It will not provide yet another authority list of species, but rather, for each species included, make available the biological and ecological information necessary to conduct biodiversity and ecosystem studies, taking advantage of lists of species already available on paper and electronically, and using the scientific names as ‘hook’ to organize biodiversity information.  
+
 **Cite As:**  
 ```
-Froese, R. and D. Pauly. Editors. 2025. FishBase.
-World Wide Web electronic publication.
-www.fishbase.org, version (04/2025).
+Froese, R. and D. Pauly. Editors. 2025. FishBase. World Wide Web electronic publication. www.fishbase.org, version (04/2025).
+```
+
+```
+Palomares, M.L.D. and D. Pauly. Editors. 2025. SeaLifeBase. World Wide Web electronic publication. www.sealifebase.org, version (04/2025).
 ```
 
 **License:**  
 [`CC BY-NC 4.0`](https://creativecommons.org/licenses/by-nc/4.0/?ref=chooser-v1)
 
-## SealifeBase
+**Access**
+Pull fishbase and sealifebase data tables through the R package [`rfishbase`](https://docs.ropensci.org/rfishbase/). Versions are frozen snapshots of the the database.
 
-**Description:**  
-
-**Cite As:**  
-
-**License:**  
+**Included Files:** 
+```bash
+fishbase_sealifebase_[yyyymmdd]/
+├── connames.parquet
+├── fb_aquarium.csv
+├── fb_common_raw.csv
+├── fb_common_to_sci.csv
+├── fb_species_raw.csv
+├── fb_synonyms_clean.csv
+├── fb_synonyms_raw.csv
+├── fb_taxa_info.csv
+├── slb_aquarium.csv
+├── slb_common_raw.csv
+├── slb_common_to_sci.csv
+├── slb_species_raw.csv
+├── slb_synonyms_clean.csv
+├── slb_synonyms_raw.csv
+└── slb_taxa_info.csv
+```
 
 ## [WoRMS World Registry of Marine Species](https://www.marinespecies.org/)
 
