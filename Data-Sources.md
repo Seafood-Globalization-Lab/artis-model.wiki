@@ -215,9 +215,11 @@ Yearly processing data is compiled / appended to an ARTIS file `model_inputs_raw
 
 **Included Files:**  
 ```bash
-EUMOFA_compiled.csv
 EUMOFA_Yearly_Processing.csv
 ```
+
+>[NOTE!]
+> This raw data file likely produces `EUMOFA_compiled.csv`
 
 ## UN Comtrade
 
@@ -242,6 +244,8 @@ FIXIT: Verify this is true -AM 2025-10-03
 ```
 ALL_HS_Codes.csv
 ```
+
+## EU Council Regulations Annex 
 
 ## [WoRMS World Registry of Marine Species](https://www.marinespecies.org/)
 
