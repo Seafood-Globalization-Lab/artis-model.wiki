@@ -13,7 +13,7 @@ git push #follow instructions to set upstream reference on Github
 
 ## Download New Batch of Raw Data
 
-- Create new `model_inputs_raw/` directory
+- Create new raw data directory with semantic version of ARTIS (*e.g.*`model_inputs_raw_1.1.0/`). This will be used for both "FAO" and "SAU model runs.
 - Download all required raw data from sources listed in the [Data Sources ARTIS Wiki Page](https://github.com/Seafood-Globalization-Lab/artis-model/wiki/Data-Sources). Links to download pages are included in each record.
 - Required Raw Data Files:
 
