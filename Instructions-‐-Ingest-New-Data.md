@@ -15,6 +15,10 @@ git push #follow instructions to set upstream reference on Github
 
 - Create new raw data directory with semantic version of ARTIS (*e.g.*`model_inputs_raw_1.1.0/`). This will be used for both "FAO" and "SAU model runs.
 - Download all required raw data from sources listed in the [Data Sources ARTIS Wiki Page](https://github.com/Seafood-Globalization-Lab/artis-model/wiki/Data-Sources). Links to download pages are included in each record.
+
+> [!Note]
+> Fishbase and Sealife base data is automatically downloaded by the `collect_fb_sld_data()` function in `01-clean-input-data.R` if the `need_new_fb_slb` variable is set to `TRUE`. This 
+
 - Required Raw Data Files:
 
 ```zsh
@@ -31,6 +35,16 @@ model_inputs_raw/
 ├── EUMOFA_compiled.csv
 └── seafood_conversion_factors.csv 
 ```
+
+> [!Warning]
+> Several model input files (as of 10-2025) do not have full provenance incorporated into the model. These include:
+> - `TaxonFunctionalCommercial_Clean.csv`
+> - `All_HS_Codes.csv`
+> - `EUMOFA_compiled.csv`
+> - `seafood_conversion_factors.csv`
+> Please copy and paste the current versions into the new `model_inputs_raw_<version>/` directory until they are fully documented. Check 
+> `artis-model` issues. These files are actually complied data and either/or the script to create or direct original file is unconfirmed at > the moment. 
+
 ## Run `artis-model/00-raw-data-assessment.qmd` 
 
 - Set data directory paths for both new and old raw data
