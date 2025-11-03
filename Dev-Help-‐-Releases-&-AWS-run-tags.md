@@ -1,6 +1,6 @@
 # Git Workflow: Reproducible AWS Run Tags with Feature Branch Rebasing
 
-**Created by Anthropic AI Positron Assistant with @theamarks discussing software dev workflow**
+**Created by Anthropic AI Positron Assistant with @theamarks discussing software dev workflow** Needs clean up but generally outlines difference in tags and releases in ARTIS model development. 
 
 ## Overview
 This workflow preserves exact reproducibility of AWS runs while maintaining clean Git history through rebasing. The key principle: **AWS run tags are "time capsules"** - they preserve the exact commit SHA that ran on AWS, even if that commit becomes dangling after rebasing.
