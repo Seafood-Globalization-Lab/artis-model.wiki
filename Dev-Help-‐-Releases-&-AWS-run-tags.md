@@ -223,3 +223,318 @@ This workflow provides:
 - ✅ **Documentation** - clear lineage of code versions and data
 
 The "dangling" tag is not a problem - it's your reproducibility guarantee.
+
+
+# Gitflow Workflow: Maintenance Release with Divergent Develop Branch
+
+## Scenario
+
+You need to create a **maintenance release v1.2.0** from an older stable base (v1.1.0) while your `develop` branch has moved far ahead with v2.0.0 changes. This workflow allows you to:
+
+- Release v1.2.0 on `main` with a specific feature from `develop-fm-species-list`
+- Keep v2.0.0 development in `develop` independent and unaffected
+- Maintain both v1.x and v2.x as parallel release lines
+
+## Branch State
+
+```
+main:     v1.0 ─── v1.1.0 ────────────────────── (will add v1.2.0 here)
+                      │
+                      │
+develop:             v1.1.0 ─── [extensive v2.0 work] ─── (working toward v2.0.0)
+                                    (far ahead of main)
+
+develop-fm-species-list: ─── [fishmeal feature] ─── (to be cherry-picked)
+```
+
+## Workflow Steps
+
+### Step 1: Create Release Branch from v1.1.0
+
+Start from the stable v1.1.0 tag, **not** from the current `develop` branch.
+
+```bash
+# Start from v1.1.0 tag
+git checkout v1.1.0
+
+# Create release branch
+git checkout -b release/1.2.0
+```
+
+### Step 2: Identify Commits to Cherry-Pick
+
+Find the specific commits in `develop-fm-species-list` that contain only the feature you want.
+
+```bash
+# View commits on feature branch that aren't in v1.1.0
+git log v1.1.0..develop-fm-species-list --oneline
+
+# View file changes to identify fishmeal-specific commits
+git log v1.1.0..develop-fm-species-list --oneline --stat
+
+# Look for commits that only touch the target files
+# Example: R/get_fmfo_allocation.R or similar
+```
+
+### Step 3: Cherry-Pick the Feature
+
+Apply only the specific commits you need.
+
+```bash
+# Cherry-pick specific commit(s)
+git cherry-pick <commit-sha>
+
+# If multiple related commits, pick them in order:
+git cherry-pick <commit-sha-1>
+git cherry-pick <commit-sha-2>
+
+# If conflicts occur, resolve them:
+git add <resolved-files>
+git cherry-pick --continue
+```
+
+**Verify the changes:**
+
+```bash
+# Check what files changed compared to v1.1.0
+git diff v1.1.0..HEAD --name-only
+
+# Should show ONLY the feature-specific files
+# If you see unexpected files, you cherry-picked too much!
+
+# View the actual changes
+git diff v1.1.0..HEAD
+```
+
+### Step 4: Prepare Release
+
+Update version numbers and documentation.
+
+```bash
+# Update DESCRIPTION file
+# Change version from 1.1.0 to 1.2.0
+
+# Update CHANGELOG.md
+cat >> CHANGELOG.md << 'EOF'
+
+## v1.2.0 (2025-11-03)
+
+### Added
+- Fishmeal species prioritization logic
+
+### Changed  
+- Updated FMFO allocation function
+
+### Notes
+- Cherry-picked from develop-fm-species-list
+- Base: v1.1.0 (commit 83ed281)
+- Maintenance release on v1.x line while v2.0 is in development
+EOF
+
+# Commit version bump
+git add DESCRIPTION CHANGELOG.md
+git commit -m "chore: Prepare release v1.2.0"
+```
+
+### Step 5: Merge to Main and Tag
+
+```bash
+# Update and merge to main
+git checkout main
+git pull origin main
+git merge --no-ff release/1.2.0 -m "Release v1.2.0: Add fishmeal prioritization
+
+Maintenance release on v1.x line.
+Cherry-picked from develop-fm-species-list.
+Base: v1.1.0"
+
+# Tag the release
+git tag -a v1.2.0 -m "Release v1.2.0
+
+Added fishmeal species prioritization feature to v1.1.0 base.
+
+Changes:
+- Enhanced FMFO allocation logic
+- Cherry-picked from develop-fm-species-list
+
+Data: Same v1.1.0 input data
+Purpose: AWS rerun with updated fishmeal logic
+
+Base: v1.1.0 (commit 83ed281)
+Feature commits: <commit-sha-1>, <commit-sha-2>"
+
+# Push main and tags
+git push origin main --tags
+```
+
+### Step 6: Tag AWS Run
+
+Create a separate tag for reproducibility of the AWS run.
+
+```bash
+# Tag for AWS run reproducibility
+git tag -a run/ARTIS_1.2.0_SAU_2025_11 -m "AWS production run: v1.2.0 with SAU data
+
+Run date: 2025-11-03
+Data: v1.1.0 input data (1996-2023)
+Instance: c5.9xlarge
+Purpose: Production run with updated fishmeal logic"
+
+git push origin run/ARTIS_1.2.0_SAU_2025_11
+```
+
+### Step 7: **Do NOT Back-Merge to Develop**
+
+This is the key difference from a standard Gitflow release.
+
+**Why skip the back-merge?**
+- `develop` is working toward v2.0.0 (intentionally diverged)
+- v1.2.0 is a maintenance release on the v1.x line
+- Merging would unexpectedly pull v1.2.0 changes into v2.0.0
+- The two release lines should remain independent
+
+### Step 8: Optional - Create Maintenance Branch
+
+If you anticipate more v1.x releases (v1.2.1, v1.3.0, etc.):
+
+```bash
+# Create a v1.x maintenance branch from v1.2.0
+git checkout v1.2.0
+git checkout -b maint/1.x
+
+# Push it
+git push origin maint/1.x
+```
+
+### Step 9: Cleanup
+
+```bash
+# Optional: Delete release branch
+git branch -d release/1.2.0
+git push origin --delete release/1.2.0
+```
+
+## Final Branch Structure
+
+```
+main:     v1.0 ─── v1.1.0 ─────────────── v1.2.0 ──── (future: v2.0.0)
+                      │                      │
+                      │                      │
+develop:             v1.1.0 ──── [v2.0 work continues] ──── (future: v2.0.0)
+                                  (not affected by v1.2.0)
+
+maint/1.x: (optional)        v1.2.0 ──── (future: v1.2.1, v1.3.0)
+
+develop-fm-species-list:  ──── (can still be merged to develop later for v2.0)
+```
+
+## What About the Feature in Develop?
+
+You have two options for `develop-fm-species-list`:
+
+### Option A: Feature Eventually Goes to v2.0
+
+If the fishmeal feature is also needed in v2.0:
+
+```bash
+# Later, when ready for v2.0:
+git checkout develop
+git merge --no-ff develop-fm-species-list -m "Merge fishmeal feature for v2.0"
+
+# The feature will be in BOTH v1.2.0 and v2.0.0
+# They arrived via different paths (cherry-pick vs. merge) - this is OK!
+```
+
+### Option B: Feature Only in v1.x Line
+
+If the feature is **only** relevant to v1.x:
+
+```bash
+# Don't merge develop-fm-species-list to develop
+# The feature lives only in the v1.2.0 release line
+```
+
+## Future Releases
+
+### For v2.0.0 (from develop)
+
+```bash
+# When v2.0.0 is ready
+git checkout develop
+# ... finish v2.0 work ...
+
+# Create release branch
+git checkout -b release/2.0.0
+# ... version bump, changelog ...
+
+# Merge to main
+git checkout main
+git merge --no-ff release/2.0.0 -m "Release v2.0.0: Major rewrite"
+git tag -a v2.0.0 -m "Release v2.0.0"
+
+# Back-merge to develop (for v2.x line)
+git checkout develop
+git merge --no-ff main
+
+# Push
+git push origin main develop --tags
+
+# Now v1.2.0 and v2.0.0 both coexist on main
+```
+
+### For Future v1.x Patches
+
+If you need v1.2.1 or v1.3.0 later:
+
+```bash
+# Start from maint/1.x or v1.2.0
+git checkout maint/1.x
+git checkout -b release/1.2.1
+
+# Make changes
+git commit -m "fix: Critical bug in v1.x"
+
+# Merge to main (skip back-merge to develop)
+git checkout main
+git merge --no-ff release/1.2.1
+git tag -a v1.2.1 -m "Hotfix for v1.x line"
+git push origin main --tags
+
+# Merge back to maint/1.x
+git checkout maint/1.x
+git merge --no-ff main
+git push origin maint/1.x
+```
+
+## Key Principles
+
+### ✅ DO:
+- Create maintenance releases from older stable tags (v1.1.0)
+- Cherry-pick specific features rather than merging entire branches
+- Keep v1.x and v2.x development independent
+- Tag AWS runs separately from version releases
+- Document which commits were cherry-picked
+
+### ❌ DON'T:
+- Back-merge maintenance releases (v1.2.0) to divergent develop
+- Merge entire feature branches that include v2.0 changes
+- Assume develop and main should always be in sync
+
+## Summary
+
+This workflow enables **parallel release lines**:
+
+✅ **v1.2.0 releases on main** - maintenance release with specific feature  
+✅ **v2.0.0 development continues in develop** - unaffected by v1.2.0  
+✅ **Both coexist on main** - main contains history of all releases  
+✅ **Independent lifecycles** - v1.x and v2.x can evolve separately  
+✅ **Clean reproducibility** - AWS run tags preserve exact states  
+
+Your `main` branch becomes the **historical record of all releases**, regardless of which development line they came from. Users can check out `main` and see the complete release history:
+
+```bash
+git log --oneline --graph main
+# Shows both v1.x and v2.x releases merging into main
+```
+
+This is a standard practice for **long-lived support** of major versions while developing the next generation.
