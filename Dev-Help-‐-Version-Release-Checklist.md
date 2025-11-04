@@ -1,1 +1,2 @@
 - [ ] `use_this::use_version("minor", push = FALSE)`
+- [ ] `usethis::use_package("ggplot2", "Suggests")` adds packages to DESCRIPTION Imports in alphabetical order.
