@@ -2,6 +2,13 @@
 This workflow preserves exact reproducibility of AWS runs while maintaining clean Git history through rebasing. The key principle: **AWS run tags are "time capsules"** - they preserve the exact commit SHA that ran on AWS, even if that commit becomes dangling after rebasing.
 
 > [!IMPORTANT]
+> The software development protocol for `artis-model` uses 2 kinds of tags: 
+>   - AWS run tags on any branch
+>   - Model version releases on `main`
+
+Typically development and AWS runs will continue to build on the last release version. For example, after `v1.1.0` is run then development would proceed building on those changes for the next version bump `v2.0`. However, there are situations where an older model version needs to be run again. Perhaps maintainers and developers want to add a feature or fix a bug for end users. In this case the developers would create a feature branch from the tagged release of the model version they want to update. For example, create an update to an older version `v1.1.0` to `v1.2.0`. 
+
+> [!WARNING]
 > The [`artis-model` Git contributing workflow](https://github.com/Seafood-Globalization-Lab/artis-model/tree/develop?tab=readme-ov-file#development-workflow--contributing) is a prerequisite to this secondary Git workflow. 
 
 ## Workflow Steps
@@ -10,7 +17,7 @@ This workflow preserves exact reproducibility of AWS runs while maintaining clea
 
 ```bash
 # Create and work on feature branch
-git checkout -b feature/add-s3-wrapper develop
+git checkout -b release-1.2.0 main
 
 # Make commits
 git commit -m "Add S3 wrapper functionality"
