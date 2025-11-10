@@ -8,4 +8,5 @@ Please check out the [ARTIS Manual](https://seafood-globalization-lab.github.io/
   - 🚢  the distribution of the database, 
   - ❓  frequently asked questions, and more. 
 
-> [!NOTE] some of the information within the manual is exactly the same as these wiki pages and various repo's READMEs as the manual compiles > various GitHub resources into a pretty static website.
+> [!NOTE] 
+> some of the information within the manual is exactly the same as these wiki pages and various repo's READMEs as the manual compiles various GitHub resources into a pretty static website.
