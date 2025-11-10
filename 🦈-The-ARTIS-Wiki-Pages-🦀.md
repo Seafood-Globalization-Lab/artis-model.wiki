@@ -13,7 +13,7 @@ These pages are part of the 🪴 living documentation for the larger ARTIS-verse
   - ❓  frequently asked questions, and more
 - The 🗣️ [ARTIS GitHub Discussions](https://github.com/orgs/Seafood-Globalization-Lab/discussions) for: 
   - Conversations and questions regarding ARTIS data
-  - ARTIS release announcements
+  - ARTIS announcements
 
 > [!NOTE] 
 > Some of the contents within the manual are exactly the same as these wiki pages and various repo's READMEs. The manual compiles various GitHub resources into a static website.
