@@ -1,6 +1,6 @@
 ### Welcome!
 
-These pages are intended to be human readable 🪴 living references for the larger ARTIS-verse contained within the [`Seafood-Globalization-Lab` GitHub organization](https://github.com/Seafood-Globalization-Lab). Official versioned documentation and metadata are contained within the code-base its self and the archived releases on [the KNB data repository](https://knb.ecoinformatics.org/). These practical wiki pages include:
+These pages are intended to be human readable 🪴 living references for the larger ARTIS-verse contained within the [`Seafood-Globalization-Lab` GitHub organization](https://github.com/Seafood-Globalization-Lab). Official versioned documentation and metadata are contained within the code-base itself and the archived releases on [the KNB data repository](https://knb.ecoinformatics.org/). These practical wiki pages include:
 
 - Data descriptions
 - Workflows for developing and maintaining the ARTIS model
