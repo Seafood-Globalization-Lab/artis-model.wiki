@@ -1,5 +1,8 @@
 This is a draft and needs organization. Just acting as a place to store things ATM (2025-11-04)
 
+
+Copy and Paste this checklist into an Issue
+
 ```markdown
 - [ ] `devtools::document()`
 - [ ] `devtools::check()`
