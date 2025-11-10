@@ -1,4 +1,4 @@
-## Welcome to the ARTIS wiki! 
+### Welcome to the ARTIS wiki! 
 
 These pages are part of the 🪴 living documentation for the larger ARTIS-verse contained within the [`Seafood-Globalization-Lab` GitHub organization](https://github.com/Seafood-Globalization-Lab). Official long-lived documentation and metadata are contained within the code-base its self and the archived releases on [the KNB data repository](https://knb.ecoinformatics.org/). These practical and easy to use wiki pages include:
 
@@ -16,4 +16,4 @@ These pages are part of the 🪴 living documentation for the larger ARTIS-verse
   - ARTIS release announcements
 
 > [!NOTE] 
-> Some of the contents within the manual is exactly the same as these wiki pages and various repo's READMEs as the manual compiles various GitHub resources into a static website.
+> Some of the contents within the manual are exactly the same as these wiki pages and various repo's READMEs. The manual compiles various GitHub resources into a static website.
