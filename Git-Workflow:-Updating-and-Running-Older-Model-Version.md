@@ -143,20 +143,6 @@ git tag -a v1.2.0 -m "Official release 1.2.0"
 git push origin main --tags
 ```
 
-## Result: Two Types of Tags
-
-After this workflow, you have:
-
-1. **AWS Run Tags** (may be dangling)
-   - `run/ARTIS_1.1.0_FAO_SAU_2025_08` → Points to exact AWS run commit
-   - Not on any branch but permanently accessible
-   - Perfect for reproducibility
-
-2. **Release Tags** (on main branch)
-   - `v1.1.0` → Points to official release merge commit
-   - On main branch, clean history
-   - Used for versioning and distribution
-
 ### Do NOT Back-Merge to Develop
 
 This is the key difference from a standard Gitflow release.
@@ -175,7 +161,24 @@ git branch -d release/1.2.0
 git push origin --delete release/1.2.0
 ```
 
-## Final Branch Structure
+## Further Details and Discussion
+
+### Result: Two Types of Tags
+
+After this workflow, you have:
+
+1. **AWS Run Tags** (may be dangling)
+   - `run/ARTIS_1.1.0_FAO_SAU_2025_08` → Points to exact AWS run commit
+   - Not on any branch but permanently accessible
+   - Perfect for reproducibility
+
+2. **Release Tags** (on main branch)
+   - `v1.1.0` → Points to official release merge commit
+   - On main branch, clean history
+   - Used for versioning and distribution
+
+
+### Final Branch Structure
 
 ```
 main:     v1.0 ─── v1.1.0 ─────────────── v1.2.0 ──── (future: v2.0.0)
@@ -189,20 +192,20 @@ maint/1.x: (optional)        v1.2.0 ──── (future: v1.2.1, v1.3.0)
 develop-fm-species-list:  ──── (can still be merged to develop later for v2.0)
 ```
 
-## Key Principles
+### Key Principles
 
-### ✅ DO:
+#### ✅ DO:
 - Tag AWS runs on feature branches before rebasing
 - Leave AWS run tags pointing to original commits (let them dangle)
 - Use semantic tag naming: `run/ARTIS_<version>_<data>_<date>`
 - Document what data and parameters were used in tag message
 
-### ❌ DON'T:
+#### ❌ DON'T:
 - Move/reassign AWS run tags after rebasing (breaks reproducibility)
 - Delete dangling AWS run tags (they're your reproducibility guarantee)
 - Worry about "detached HEAD" state when checking out run tags
 
-## Why This Works for Reproducibility
+### Why This Works for Reproducibility
 
 1. **Exact Commit SHA**: Tag preserves the exact code state that ran on AWS
 2. **Permanent Reference**: Git never deletes commits referenced by tags
@@ -210,7 +213,7 @@ develop-fm-species-list:  ──── (can still be merged to develop later for
 4. **Always Accessible**: Can checkout, branch, or compare anytime
 5. **Clean Main History**: Official releases on main remain clean
 
-## Documentation in Tag Messages
+### Documentation in Tag Messages
 
 When creating AWS run tags, include comprehensive metadata:
 
@@ -241,7 +244,7 @@ Notes:
 "
 ```
 
-## Tag Naming Convention
+### Tag Naming Convention
 
 ```
 run/ARTIS_<version>_<data-type>_<run-date>
@@ -249,11 +252,3 @@ run/ARTIS_<version>_<data-type>_<run-date>
 Examples:
 - run/ARTIS_1.1.0_FAO_SAU_2025_08
 ```
-
-## Summary
-
-This workflow provides:
-- ✅ **Reproducibility** - exact commit that ran on AWS
-- ✅ **Clean Git history** - main branch has tidy release tags
-- ✅ **Flexibility** - can create patches from exact run states
-- ✅ **Documentation** - clear lineage of code versions and data
