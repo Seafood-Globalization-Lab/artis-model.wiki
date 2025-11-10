@@ -20,7 +20,7 @@ This example workflow is for a **maintenance release v1.2.0** from an older stab
 
 ## Branch State
 
-```
+```bash
 main:     v1.0 ─── v1.1.0 ────────────────────── (will add v1.2.0 here)
                       │
                       │
@@ -28,6 +28,7 @@ develop:             v1.1.0 ─── [extensive v2.0 work] ─── (working t
                                     (far ahead of main)
 
 develop-fm-species-list: ─── [fishmeal feature] ─── (to be cherry-picked)
+```
 
 ## Workflow Steps
 
