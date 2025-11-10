@@ -18,7 +18,7 @@ This example workflow is for a **maintenance release v1.2.0** from an older stab
 - Keep v2.0.0 development in `develop` independent and unaffected
 - Maintain both v1.x and v2.x as parallel release lines
 
-## Branch State
+### Branch State
 
 ```bash
 main:     v1.0 ─── v1.1.0 ────────────────────── (will add v1.2.0 here)
