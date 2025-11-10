@@ -6,12 +6,12 @@ These pages are part of the 🪴 living documentation for the larger ARTIS-verse
 - Workflows for developing and maintaining the ARTIS model
 
 ### Further Resources
-- Please check out the [ARTIS Manual](https://seafood-globalization-lab.github.io/artis-manual/) for more information on: 
+- Please check out the 📖 [ARTIS Manual](https://seafood-globalization-lab.github.io/artis-manual/) for more information on: 
   - 🐟  the impetus behind ARTIS
   - 🧮  the math underlying the model
   - 🚢  the distribution of the database
   - ❓  frequently asked questions, and more
-- The [ARTIS GitHub Discussions](https://github.com/orgs/Seafood-Globalization-Lab/discussions) for: 
+- The 🗣️ [ARTIS GitHub Discussions](https://github.com/orgs/Seafood-Globalization-Lab/discussions) for: 
   - Conversations and questions regarding ARTIS data
   - ARTIS release announcements
 
