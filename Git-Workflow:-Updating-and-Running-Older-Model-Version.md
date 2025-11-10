@@ -15,7 +15,7 @@ This workflow preserves reproducibility of AWS runs while maintaining clean Git 
 
 ### Start Update by Finding `artis-model` release tag
 
-To update a previous version of `artis-model`, **Start with official model release on the `main` branch**. Official release tags are easy to find and often contain completed documentation. ARTIS official releases follow semantic versioning and look like `v1.1.0`. Please avoid updating from ordinary commits or from development feature branches if possible. Starting from a well documented and version place is best practice. *Note:* AWS run tags look like `run/ARTIS_2.0_FAO_2025_09_11`, do not use, they can be on any branch.
+To update a previous version of `artis-model`, **Start with official model release on the `main` branch**. Official release tags are easy to find and often contain completed documentation. ARTIS official releases follow semantic versioning and look like `v1.1.0`. Please avoid updating from ordinary commits or from development feature branches if possible. Starting from a well documented and version place is best practice. *Note: AWS run tags look like `run/ARTIS_2.0_FAO_2025_09_11`, do not use, they can be on any branch*.
 
 ```bash
 # Get and look at tags and releases on GitHub
@@ -32,16 +32,16 @@ git checkout v1.1.0
 git checkout -b release-1.2.0
 ```
 
-There are many git options on how to incorporate the updates you need. Here is an example of copying specific updates to a function into this release branch from a develop feature branch. This is not required to make your updates, just providing and example that might be useful.
+  *There are many git options on how to incorporate the updates you need. Here is an **example of copying specific files from a different     branch into the active branch**. This is not required to make your updates, just providing and example that might be useful.*
 
-```bash
-# EXAMPLE: Manually copy just the function file from a feature branch
-# develop-fm-species-list is the feature branch and R/get_fmfo_allocation.R is the desired function file path
-git checkout develop-fm-species-list -- R/get_fmfo_allocation.R
+  ```bash
+  # EXAMPLE: Manually copy just the function file from a feature branch
+  # develop-fm-species-list is the feature branch and R/get_fmfo_allocation.R is the desired function file path
+  git checkout develop-fm-species-list -- R/get_fmfo_allocation.R
 
-# commit the staged changes from above to the example release-1.2.0 branch
-git commit -m "Copied from develop-fm-species-list branch. Fishmeal prioritization from gray lit."
-```
+  # commit the staged changes from above to the example release-1.2.0 branch
+  git commit -m "Copied from develop-fm-species-list branch. Fishmeal prioritization from gray lit."
+  ```
 
 ```bash
 
