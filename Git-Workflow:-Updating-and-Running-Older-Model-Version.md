@@ -70,6 +70,7 @@ git checkout -b release-1.2.0
   ```
 
 - Document changes in the `./CHANGELOG.md` file in preparation for upcoming release. 
+- Document changes in `.DESCRIPTION` file for the `artis` package
 
 ### Run Update on AWS
 
