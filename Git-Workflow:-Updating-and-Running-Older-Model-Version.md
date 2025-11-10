@@ -1,19 +1,19 @@
 ## Overview
-This workflow preserves exact reproducibility of AWS runs while maintaining clean Git history through rebasing. The key principle: **AWS run tags are "time capsules"** - they preserve the exact commit SHA that ran on AWS, even if that commit becomes dangling after rebasing.
-
-> [!IMPORTANT]
-> The software development protocol for `artis-model` uses 2 kinds of tags: 
->   - AWS run tags on any branch (`git tag -a run/ARTIS_<semantic version coming up>_<production type>_<yyyy_mm_dd>`)
->   - Model version releases on `main` (`git tag -a v1.1.0 -m "Official release 1.1.0"`)
-
-Typically development and AWS runs will continue to build on the last release version. For example, after `v1.1.0` is run then development would proceed building on those changes for the next version bump `v2.0`. However, there are situations where an older model version needs to be run again. Perhaps maintainers and developers want to add a feature or fix a bug for end users. In this case the developers would create a feature branch from the tagged release of the model version they want to update. For example, create an update to an older version `v1.1.0` to `v1.2.0`. 
+This workflow preserves exact reproducibility of AWS runs while maintaining clean Git history through tags. The key principle: **AWS run tags are "time capsules"** - they preserve the exact commit SHA that ran on AWS, even if that commit becomes dangling after rebasing.
 
 > [!WARNING]
 > The [`artis-model` Git contributing workflow](https://github.com/Seafood-Globalization-Lab/artis-model/tree/develop?tab=readme-ov-file#development-workflow--contributing) is a mandatory prerequisite to this secondary Git workflow. 
 
+> [!IMPORTANT]
+> The software development protocol for `artis-model` uses 2 kinds of tags in the following format: 
+>   - AWS run tags on any branch (*e.g* `git tag -a run/ARTIS_<release to be>_<production type>_<yyyy_mm_dd>`)
+>   - Model version releases on `main` (*e.g.* `git tag -a v1.1.0 -m "Official release 1.1.0"`)
+
+Typically development and AWS runs will continue to build on the last release version. For example, after `v1.1.0` is run then development would proceed building on those changes for the next version bump `v2.0`. However, there are situations where an older model version needs to be run again. Perhaps maintainers and developers want to add a feature or fix a bug for end users. In this case the developers would create a feature branch from the tagged release of the model version they want to update. For example, create an update to an older version `v1.1.0` to `v1.2.0`. 
+
 ## Workflow Steps
 
-### 1. Development and AWS Run Tagging
+### 1. Create 
 
 ```bash
 # Create and work on feature branch
@@ -23,12 +23,18 @@ git checkout -b release-1.2.0 main
 git commit -m "Add S3 wrapper functionality"
 git commit -m "Update data processing logic"
 
-# Before AWS run, tag the exact commit state
-git tag -a run/ARTIS_1.1.0_FAO_SAU_2025_08 -m "AWS run: FAO and SAU data, 1996-2023"
-git push origin feature/add-s3-wrapper
-git push origin run/ARTIS_1.1.0_FAO_SAU_2025_08
+# Ensure local `artis-model` repo is feature branch when setting up `artis-hpc` for running on AWS
+git checkout release-1.2.0
 
-# Note: Tag now points to commit ABC123
+# Immediately after successful AWS run, tag the exact commit state on this branch
+git checkout release-1.2.0
+git tag -a run/ARTIS_1.2.0_SAU_2025_11_10 -m "Run ARTIS on AWS SAU 1996-2019 with literature supported fishmeal"
+
+# push branch to GitHub
+git push origin release-1.2.0
+
+# push tag to GitHub
+git push origin run/ARTIS_1.2.0_SAU_2025_11_10
 ```
 
 ### 2. Rebase Feature Branch to Develop
