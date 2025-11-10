@@ -1,10 +1,11 @@
+### Welcome!
 
 These pages are part of the 🪴 living documentation for the larger ARTIS-verse contained within the [`Seafood-Globalization-Lab` GitHub organization](https://github.com/Seafood-Globalization-Lab). Official long-lived documentation and metadata are contained within the code-base its self and the archived releases on [the KNB data repository](https://knb.ecoinformatics.org/). These practical and easy to use wiki pages include:
 
 - Data descriptions and
 - Workflows for developing and maintaining the ARTIS model
 
-## Further Resources
+### Further Resources
 - Please check out the [ARTIS Manual](https://seafood-globalization-lab.github.io/artis-manual/) for more information on: 
   - 🐟  the impetus behind ARTIS
   - 🧮  the math underlying the model
