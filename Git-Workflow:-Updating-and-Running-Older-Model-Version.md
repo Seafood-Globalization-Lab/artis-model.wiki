@@ -1,5 +1,7 @@
-## Overview
-This workflow preserves exact reproducibility of AWS runs while maintaining clean Git history through tags. The key principle: **AWS run tags are "time capsules"** - they preserve the exact commit SHA that ran on AWS, even if that commit becomes dangling after rebasing.
+## When to Use this Workflow
+Typically development and AWS runs will continue to build on the last release version. For example, after `v1.1.0` is run then development would proceed building on those changes for the next version bump `v2.0`. However, there are situations where an older model version needs to be run again. Perhaps maintainers and developers want to add a feature or fix a bug for end users. In this case the developers would create a feature branch from the tagged release of the model version they want to update. For example, create an update to an older version `v1.1.0` to `v1.2.0`. **This is the scenario that this wiki page addresses.**
+
+This workflow preserves reproducibility of AWS runs while maintaining clean Git history through tags. The key principle: **AWS run tags are "time capsules"** - they preserve the exact commit SHA that ran on AWS, even if that commit becomes dangling after rebasing.
 
 > [!WARNING]
 > The [`artis-model` Git contributing workflow](https://github.com/Seafood-Globalization-Lab/artis-model/tree/develop?tab=readme-ov-file#development-workflow--contributing) is a mandatory prerequisite to this secondary Git workflow. 
@@ -9,19 +11,39 @@ This workflow preserves exact reproducibility of AWS runs while maintaining clea
 >   - AWS run tags on any branch (*e.g* `git tag -a run/ARTIS_<release to be>_<production type>_<yyyy_mm_dd>`)
 >   - Model version releases on `main` (*e.g.* `git tag -a v1.1.0 -m "Official release 1.1.0"`)
 
-Typically development and AWS runs will continue to build on the last release version. For example, after `v1.1.0` is run then development would proceed building on those changes for the next version bump `v2.0`. However, there are situations where an older model version needs to be run again. Perhaps maintainers and developers want to add a feature or fix a bug for end users. In this case the developers would create a feature branch from the tagged release of the model version they want to update. For example, create an update to an older version `v1.1.0` to `v1.2.0`. 
-
 ## Workflow Steps
 
-### 1. Create 
+### Start Update by Finding `artis-model` release tag
+
+To update a previous version of `artis-model`, **Start with official model release on the `main` branch**. Official release tags are easy to find and often contain completed documentation. ARTIS official releases follow semantic versioning and look like `v1.1.0`. Please avoid updating from ordinary commits or from development feature branches if possible. Starting from a well documented and version place is best practice. *Note:* AWS run tags look like `run/ARTIS_2.0_FAO_2025_09_11`, do not use, they can be on any branch.
 
 ```bash
-# Create and work on feature branch
-git checkout -b release-1.2.0 main
+# Get and look at tags and releases on GitHub
+git fetch --all --tags
 
-# Make commits
-git commit -m "Add S3 wrapper functionality"
-git commit -m "Update data processing logic"
+# Inspect tags
+git tag
+
+# switch repo to the official release tag you want, just like a branch (`v1.1.0` for example)
+git checkout v1.1.0
+
+# Create and work on feature branch
+# prefix is `release-*` and not `develop-*` because it was not created from develop
+git checkout -b release-1.2.0
+```
+
+There are many git options on how to incorporate the updates you need. Here is an example of copying specific updates to a function into this release branch from a develop feature branch. This is not required to make your updates, just providing and example that might be useful.
+
+```bash
+# EXAMPLE: Manually copy just the function file from a feature branch
+# develop-fm-species-list is the feature branch and R/get_fmfo_allocation.R is the desired function file path
+git checkout develop-fm-species-list -- R/get_fmfo_allocation.R
+
+# commit the staged changes from above to the example release-1.2.0 branch
+git commit -m "Copied from develop-fm-species-list branch. Fishmeal prioritization from gray lit."
+```
+
+```bash
 
 # Ensure local `artis-model` repo is feature branch when setting up `artis-hpc` for running on AWS
 git checkout release-1.2.0
