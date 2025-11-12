@@ -116,7 +116,7 @@ git pull origin main
 git checkout release-1.2.0
 
 # Rebase your feature branch onto GitHub (origin) main branch
-git rebase origin main
+git rebase origin/main
 
 # Push rebased branch (requires force push)
 git push origin release-1.2.0 --force
