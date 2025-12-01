@@ -5,7 +5,7 @@ These pages are intended to be human readable 🪴 living references for the lar
 - Data descriptions (may not fit all ARTIS versions)
 - Workflows for developing and maintaining the ARTIS model
 
-### Further Resources
+## Further Resources
 - Please check out the 📖 [ARTIS Manual](https://seafood-globalization-lab.github.io/artis-manual/) for more information on: 
   - 🐟  the impetus behind ARTIS
   - 🧮  the math underlying the model
