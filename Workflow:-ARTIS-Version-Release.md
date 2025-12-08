@@ -26,4 +26,6 @@ Copy and Paste this checklist into an Issue
 - Click "confirm bypass rules and merge"
 
 - Draft a new release on `main`
+  - use existing outline template to fill in release information
+- Announce on `Seafood-Globalization-Lab` Discussions page
 
