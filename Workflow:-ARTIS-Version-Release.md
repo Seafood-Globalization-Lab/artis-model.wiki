@@ -22,4 +22,8 @@ Copy and Paste this checklist into an Issue
 - If solo maintainer/developer - Click "Merge without waiting for requirements to be met (bypass rules)"
 - Check dropdown in "Bypass rules and merge" button - ensure "create a merge commit" 
 - outside collaborations are required to go through code review before changes are integrated. 
+- Add more detail to merge commit title like "Merge Release 1.2.0 (#185) Improve fishmeal preference"
+- Click "confirm bypass rules and merge"
+
+- Draft a new release on `main`
 
