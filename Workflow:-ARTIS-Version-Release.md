@@ -15,3 +15,11 @@ Copy and Paste this checklist into an Issue
 - tag exact AWS deployment commit (regardless of branch) on `artis-model` and `artis-hpc`
 - Update `CHANGELOG.md` 
 - Update `renv.lock` file OR explict record of dependencies. 
+- Update `README`
+  - bump version number in citations
+  - Update "what's new" section
+- Pull Request `develop` or release staging branch to `main`
+- If solo maintainer/developer - Click "Merge without waiting for requirements to be met (bypass rules)"
+- Check dropdown in "Bypass rules and merge" button - ensure "create a merge commit" 
+- outside collaborations are required to go through code review before changes are integrated. 
+
