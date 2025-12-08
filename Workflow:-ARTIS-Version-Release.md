@@ -10,3 +10,6 @@ Copy and Paste this checklist into an Issue
 - [ ] `use_this::use_version("minor", push = FALSE)`
 - [ ] `usethis::use_package("ggplot2", "Suggests")` adds packages to DESCRIPTION Imports in alphabetical order.
 ```
+
+- tag exact AWS deployment commit (regardless of branch) on `artis-model` and `artis-hpc`
+- Update `CHANGELOG.md` 
