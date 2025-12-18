@@ -11,7 +11,7 @@ Copy and Paste this checklist into an Issue
 - [ ] `usethis::use_package("ggplot2", "Suggests")` adds packages to DESCRIPTION Imports in alphabetical order.
 ```
 
-# not in order - just notes right now
+# just notes right now
 - tag exact AWS deployment commit (regardless of branch) on `artis-model` and `artis-hpc`
 - Update `CHANGELOG.md` 
 - Update `renv.lock` file OR explict record of dependencies. 
