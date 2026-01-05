@@ -10,7 +10,17 @@ Below is a informal record of the files included in select ARTIS datasets:
 
 ## v1.2.0 FAO 2025-11-20
 
+```
+├── attribute_tables/
+│   ├──
+│   └── 
+├── 
+├── 
+├── 
+├── 
+└── src
 
+```
 
 ## v1.2.0 SAU 2025-11-14
 
