@@ -18,6 +18,7 @@ Copy and Paste this checklist into an Issue
 - Update `README`
   - bump version number in citations
   - Update "what's new" section
+- Update `./inst/CITATION` file - bump version (Probably need to move this to root)
 - Pull Request `develop` or release staging branch to `main`
 - If solo maintainer/developer - Click "Merge without waiting for requirements to be met (bypass rules)"
 - Check dropdown in "Bypass rules and merge" button - ensure "create a merge commit" 
