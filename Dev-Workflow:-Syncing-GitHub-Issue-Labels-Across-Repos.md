@@ -2,12 +2,6 @@
 
 This document describes how to sync GitHub issue labels from a reference repository (`artis-model`) to multiple target repositories in the [Seafood Globalization Lab](https://github.com/Seafood-Globalization-Lab) GitHub organization using the [`github-label-sync`](https://github.com/Financial-Times/github-label-sync) CLI tool.
 
-The target repositories are:
-
-- `ssf-trade-interactions`
-- `fmfo_nutrient_flows`
-- `ssf-trade-review`
-
 ## Prerequisites
 
 ### 1. Install Node.js and `github-label-sync`
@@ -124,3 +118,9 @@ github-label-sync \
 > [!NOTE]  
 Run all commands from the **Terminal** tab in Positron (or any zsh terminal), not the R console. The R console does not have access to shell environment variables set with `export`.
 >
+
+Here is the labels.json file: 
+
+```json
+[{"color":"F6CAF2","description":"Maths","name":":abacus:  Analysis / Stats"},{"color":"FBCA04","description":"Create a beautiful story","name":":art: Data Viz / Reporting"},{"color":"5988F2","description":"Improvements or additions to documentation","name":":book: documentation"},{"color":"DE605A","description":"Something isn't working","name":":bug: bug"},{"color":"E78B46","description":"This issue or pull request already exists","name":":dancers:  duplicate"},{"color":"A6FC7C","description":"Extra attention is needed","name":":hand: help wanted"},{"color":"0C9DC1","description":"wrangle, organize, and clean data","name":":soap: data cleaning"},{"color":"e4e669","description":"Further information is requested","name":":thought_balloon:   question"},{"color":"BD77F4","description":"Something is holding this up","name":":traffic_light: on hold"},{"color":"069A43","description":"file, folder, directory, architecture","name":":classical_building: Organize"},{"color":"a2eeef","description":"New functionality or feature request","name":":magic_wand: enhancement"}]
+```
