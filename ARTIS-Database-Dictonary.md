@@ -1,9 +1,9 @@
 The ARTIS model outputs a series of tables that make up the ARTIS database. These tables are described below with column names and descriptions. 
 
-**Definitions:**
+**Database-wide Definitions:**
 - *ISO3c* - The [ISO 3166 standard](https://en.wikipedia.org/wiki/ISO_3166) is maintained by the International Organization for Standardization ([ISO](https://en.wikipedia.org/wiki/International_Organization_for_Standardization)). The [ISO 3166-1 alpha-3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3) is the three letter version of this standard which is more easily for humans to associate with country names. 
 
-- *HS* - Harmonized System (HS) also referred to as the Harmonized Commodity Description and Coding System maintained by the [World Customs Organization](https://en.wikipedia.org/wiki/World_Customs_Organization) (WCO) for standardized international identification of traded products and goods. 
+- *HS* - Harmonized System (HS) classification version. Also referred to as the Harmonized Commodity Description and Coding System maintained by the World Customs Organization [World Customs Organization](https://en.wikipedia.org/wiki/World_Customs_Organization) (WCO) for standardized international identification of traded products and goods. 
 
 - *BACI* - Dataset produced by CEPII (French center for researching the world economy). "Yearly data on bilateral trade flows at the product level" derived from UN Comtrade data. 
 
