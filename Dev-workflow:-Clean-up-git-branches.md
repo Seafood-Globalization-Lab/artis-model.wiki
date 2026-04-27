@@ -1,6 +1,6 @@
-This guide covers how to remove stale local branches that no longer exist on the remote.
+This guide covers how to remove stale local branches that no longer exist on the remote (GitHub).
 
-Over time, local repositories accumulate branches that have already been merged
+Over time, local git repositories accumulate branches that have already been merged
 and deleted on the remote. They can cause problems when the user forgets their status, they diverge from the origin version, and they create clutter.
 
 The commands below help you identify and remove them.
