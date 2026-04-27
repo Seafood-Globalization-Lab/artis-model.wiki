@@ -1,11 +1,8 @@
-# Cleaning Up Local Git Branches
-
 This guide covers how to remove stale local branches that no longer exist on the remote.
 
-## Background
-
 Over time, local repositories accumulate branches that have already been merged
-and deleted on the remote. These don't cause problems, but they create clutter.
+and deleted on the remote. They can cause problems when the user forgets their status, they diverge from the origin version, and they create clutter.
+
 The commands below help you identify and remove them.
 
 ## Step 1: Fetch and Prune Remote Tracking Refs
