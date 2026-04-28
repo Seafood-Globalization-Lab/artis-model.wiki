@@ -1,10 +1,11 @@
 ## Welcome to the 🦈 ARTIS Wiki Pages 🦀
 
-These pages are intended to be human readable 🪴 living references for the larger ARTIS-verse contained within the [`Seafood-Globalization-Lab` GitHub organization](https://github.com/Seafood-Globalization-Lab). Official versioned documentation and metadata are contained within the code-base itself and the archived releases on [the KNB data repository](https://knb.ecoinformatics.org/). 
+These pages are intended to be living references for the ARTIS-verse contained within the [`Seafood-Globalization-Lab`](https://github.com/Seafood-Globalization-Lab) GitHub organization. 
 
-These wiki pages include:
-- Datatable descriptions and definitions
-- Software development workflows for maintaining and updating the ARTIS model
+Wiki pages include:
+- ARTIS Database Dictionaries - `ARTIS Database Dictionary vX.x`
+- Software development workflows for maintaining and updating the ARTIS model - `Dev Workflow`
+- Placeholder and unfinished pages `Draft *`
 
 ## Further Resources
 - Please check out the 📖 [ARTIS Manual](https://seafood-globalization-lab.github.io/artis-manual/) for more information on: 
@@ -12,6 +13,8 @@ These wiki pages include:
   - 🧮  the math underlying the model
   - 🚢  the distribution of the database
   - ❓  frequently asked questions, and more
+- The [ARTIS version changelog](https://github.com/Seafood-Globalization-Lab/artis-model/blob/main/CHANGELOG.md) for technical documentation of changes between model versions. 
+- The [ARTIS Release Notes](https://github.com/Seafood-Globalization-Lab/artis-model/releases) for a summary of a model version. 
 - The 🗣️ [ARTIS GitHub Discussions](https://github.com/orgs/Seafood-Globalization-Lab/discussions) for: 
   - Conversations and questions regarding ARTIS data
   - ARTIS announcements
