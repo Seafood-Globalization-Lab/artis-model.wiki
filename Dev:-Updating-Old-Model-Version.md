@@ -57,8 +57,8 @@ git checkout -b release-1.2.0
 
   ```bash
   # EXAMPLE: Manually copy just the function file from a feature branch
-  # develop-fm-species-list is the feature branch and R/get_fmfo_allocation.R is the desired function file path
-  git checkout develop-fm-species-list -- R/get_fmfo_allocation.R
+  # develop-fm-species-list is the feature branch and R/get_fmfo_species.R is the desired function file path
+  git checkout develop-fm-species-list -- R/get_fmfo_species.R
 
   # commit the staged changes from above to the example release-1.2.0 branch
   git commit -m "Copied from develop-fm-species-list branch. Fishmeal prioritization from gray lit."
