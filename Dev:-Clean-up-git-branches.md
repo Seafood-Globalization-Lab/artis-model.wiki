@@ -43,6 +43,21 @@ git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D
 
 > **Caution:** Use `-D` carefully — it will delete branches with unmerged commits.
 
+## Delete Stale Remote (GitHub) Branches
+
+```bash
+git branch -a
+```
+
+```bash 
+git push origin --delete develop-feature-branch-name
+```
+
+```bash
+git fetch --prune
+```
+
+
 ## Notes
 
 - Your **current branch** will never be deleted by these commands.
