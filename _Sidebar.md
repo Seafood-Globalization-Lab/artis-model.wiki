@@ -1,3 +1,6 @@
+## 🏠 Home
+- [[Home]]
+
 ## 📚 Database Dictionaries
 - [[ARTIS Database Dictonary v1.0]]
 - [[ARTIS Database Dictonary v1.2]]
