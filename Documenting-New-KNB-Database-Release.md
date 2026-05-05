@@ -13,7 +13,7 @@ Anything else?
 
 ### Email 
 
-Subject: New ARTIS Database Release: v1.2.0 Now Available on KNB
+Subject: 🐟 New ARTIS v1.2 Database Release: Now Available on KNB
 
 ```
 ╔═════════════════════════════════════════════╗
@@ -53,15 +53,16 @@ ARTIS (Aquatic Resource Trade In Species) reconstructs global seafood supply cha
 
 🐟 KNB data repository --> https://doi.org/10.5063/F1ZS2V05
 
-Citation:
-> Jessica Gephart, & Althea Marks. (2026). Aquatic Resource Trade in Species (ARTIS) Database v1.2 FAO 1996-2020. Knowledge Network for Biocomplexity. https://doi.org/10.5063/F1ZS2V05.
-
 —— Companion Resources ——
 
 - **Database Dictionary & Wiki**: https://github.com/Seafood-Globalization-Lab/artis-model/wiki/ARTIS-Database-Dictonary-v1.2
 - **Questions or issues? Post in GitHub Discussions**: https://github.com/orgs/Seafood-Globalization-Lab/discussions
 - **ARTIS Manual (methods, data access, FAQs)**: https://seafood-globalization-lab.github.io/artis-manual/
   - *Please note this is not fully up-to-date with the ARTIS v1.2* We are diligently working on updating all of our documentation. 
+
+—— Please Cite Data as ——
+
+Jessica Gephart, & Althea Marks. (2026). Aquatic Resource Trade in Species (ARTIS) Database v1.2 FAO 1996-2020. Knowledge Network for Biocomplexity. https://doi.org/10.5063/F1ZS2V05.
 
 Best,
 [YOUR NAME]
