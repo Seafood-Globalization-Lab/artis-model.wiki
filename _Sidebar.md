@@ -7,7 +7,7 @@
 - [[Dev: Syncing GitHub Issue Labels Across Repos]]
 - [[Dev: Updating Old Model Version]]
 
-## 📝 Drafts
+## 📝 Wiki Drafts
 - [[Draft Archiving on KNB]]
 - [[Draft Workflow: ARTIS Version Release]]
 - [[Draft Workflow: Ingest New Data]]
