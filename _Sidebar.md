@@ -15,5 +15,5 @@
 - [[Archiving on KNB]]
 - [[Data–code–output Version Mapping]]
 - [[Software Development]]
-- [[ARTIS Version Release]]
+- [[Documenting New ARTIS Model Version]]
 - [[Ingest New Data]]
