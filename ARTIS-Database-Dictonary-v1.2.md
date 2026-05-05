@@ -45,7 +45,7 @@ Core ARTIS output table derived from the ARTIS trade table. Each row represents 
 
 
 ## `reference_production`
-A reference table of the national aquaculture and capture fisheries production data (sourced from FAO) used as inputs to the ARTIS model. Each row represents reported production of a taxon by a country for a given year, in live weight tonnes. Used in `solve_qp()` and `reweight_X()` to constrain and reweight the trade composition estimates.
+A reference table of the national aquaculture and capture fisheries production data (sourced from FAO) used as inputs to the ARTIS model. Each row represents reported production of a taxon by a country for a given year, in live weight tonnes.
  
 | Column Name           | R Data Type | Database Data Type | Description / Values |
 |----------------------|-------------|--------------------|----------------------|
@@ -59,7 +59,7 @@ A reference table of the national aquaculture and capture fisheries production d
 
 
 ## `reference_trade_baci`
-A reference table of the raw bilateral trade flow data sourced from the BACI database (CEPII), used as inputs to the ARTIS model. Each row represents a reported trade flow between an exporting and importing country for a given hs6 and year, in product weight tonnes. Used in `create_snet()` to construct the trade matrices solved by the optimization.
+A reference table of the raw bilateral trade flow data sourced from the BACI database (CEPII), used as inputs to the ARTIS model. Each row represents a reported trade flow between an exporting and importing country for a given hs6 and year, in product weight tonnes.
  
 | Column Name          | R Data Type | Database Data Type | Description / Values |
 |--------------------|-------------|--------------------|----------------------|
@@ -85,7 +85,7 @@ A reference table of all countries appearing in the ARTIS outputs. Contains coun
 
 
 ## `reference_hs6_taxa_resolution`
-A reference table recording the full many-to-many mapping between hs6 codes and production taxa across all HS versions, produced by `categorize_hs_to_taxa()`. Each row represents a single taxon–hs6 pairing and documents how that pairing was established and at what taxonomic resolution. Where a production taxon could not be matched to an hs6 at its originally reported taxonomic level, it is stepped up the taxonomic hierarchy — from species to genus, family, order, then class — until a match is found, with both the modified taxon name and the nature of that reclassification recorded.
+A reference table recording the full many-to-many mapping between hs6 codes and production taxa across all HS versions. Each row represents a single taxon-hs6 pairing and documents how that pairing was established and at what taxonomic resolution. Where a production taxon could not be matched to an hs6 at its originally reported taxonomic level, it is stepped up the taxonomic hierarchy - from species to genus, family, order, then class - until a match is found, with both the modified taxon name and the nature of that reclassification recorded.
  
 | Column Name              | R Data Type | Database Data Type | Description / Values |
 |-------------------------|-------------|--------------------|----------------------|
@@ -104,7 +104,7 @@ A reference table recording the full many-to-many mapping between hs6 codes and 
 
 
 ## `reference_hs6`
-A reference table of all hs6 commodity codes in the Harmonized System (HS) chapter 3.
+A reference table of relevant hs6 commodity codes in the Harmonic System (HS).
  
 | Column Name          | R Data Type | Database Data Type    | Description / Values |
 |--------------------|-------------|----------------------|----------------------|
