@@ -1,4 +1,4 @@
-## Welcome to the 🦈 ARTIS Wiki Pages 🦀
+## 🦈 Welcome to the ARTIS Wiki Pages 🦀
 
 These pages are intended to be living references for the ARTIS-verse contained within the [`Seafood-Globalization-Lab`](https://github.com/Seafood-Globalization-Lab) GitHub organization. 
 
