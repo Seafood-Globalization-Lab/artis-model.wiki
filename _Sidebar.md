@@ -6,9 +6,9 @@
 - [[ARTIS Database Dictonary v1.2]]
 
 ## 🛠️ Dev Workflows
-- [[Dev: Clean up git branches]]
-- [[Dev: Syncing GitHub Issue Labels Across Repos]]
-- [[Dev: Updating Old Model Version]]
+- [[Clean up git branches]]
+- [[Syncing GitHub Issue Labels Across Repos]]
+- [[Updating Old Model Version]]
 
 ## 📝 Wiki Drafts
 - [[Draft Archiving on KNB]]
