@@ -12,8 +12,8 @@
 - [[Updating Old Model Version]]
 
 ## 📝 Wiki Drafts
-- [[Draft Archiving on KNB]]
-- [[Draft Data–code–output Version Mapping]]
-- [[Draft Dev: Software Development]]
-- [[Draft Workflow: ARTIS Version Release]]
-- [[Draft Workflow: Ingest New Data]]
+- [[Archiving on KNB]]
+- [Data–code–output Version Mapping]]
+- [[Software Development]]
+- [[ARTIS Version Release]]
+- [[Ingest New Data]]
