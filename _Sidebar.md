@@ -13,7 +13,7 @@
 
 ## 📝 Wiki Drafts
 - [[Archiving on KNB]]
-- [Data–code–output Version Mapping]]
+- [[Data–code–output Version Mapping]]
 - [[Software Development]]
 - [[ARTIS Version Release]]
 - [[Ingest New Data]]
