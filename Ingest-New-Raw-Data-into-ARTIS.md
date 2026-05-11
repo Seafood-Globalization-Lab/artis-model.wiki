@@ -11,8 +11,8 @@ This workflow outlines the broad steps required to set up and run a new set of r
 ### -- GitHub issue checklist ----------------
 
 ```
-- [ ] Ensure `artis-model@develop` branch is up-to-date with `artis-model@main`
-- [ ] Run `devtools::check()` to run software checks - ensure no FAILS
+- [ ] `artis-model@develop` branch is up-to-date with `artis-model@main`
+- [ ] Run `devtools::check()` software checks with no `FAILS`
 - [ ] Create new feature branch from `artis-model@develop`
 - [ ] Download new FAO Global Production data
 - [ ] Download new BACI (exclude HS92)
