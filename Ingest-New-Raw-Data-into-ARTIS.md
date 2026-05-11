@@ -14,8 +14,9 @@ This workflow outlines the broad steps required to set up and run a new set of r
 - [ ] Ensure `artis-model@develop` branch is up-to-date with `artis-model@main`
 - [ ] Run `devtools::check()` to run software checks - ensure no FAILS
 - [ ] Create new feature branch from `artis-model@develop`
-- [ ] Download new FAO Global Production data into `model_inputs_raw_<prod_type>_<x.x>/`
-- [ ] Download new BACI (HS96 - HS<newest_version>)
+- [ ] Download new FAO Global Production data
+- [ ] Download new BACI (exclude HS92)
+- [ ] Download new FAO Annual Population 
 
 ```
 
