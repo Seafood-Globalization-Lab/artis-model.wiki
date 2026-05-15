@@ -17,4 +17,4 @@
 - [[Software Development]]
 - [[Documenting New ARTIS Model Version]]
 - [[Documenting New KNB Database Release]]
-- [[Ingest New Data]]
+- [[Ingest New Raw Data into ARTIS]]
