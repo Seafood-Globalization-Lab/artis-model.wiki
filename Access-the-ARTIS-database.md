@@ -1,6 +1,7 @@
 ## Where is the data?
 
-The ARTIS v1.2 FAO data is publicly available on the KNB data repository here --> [https://doi.org/10.5063/F1ZS2V05](https://doi.org/10.5063/F1ZS2V05)
+- **ARTIS v1.2 FAO** data is publicly available on the KNB data repository here --> [https://doi.org/10.5063/F1ZS2V05](https://doi.org/10.5063/F1ZS2V05)
+- **ARTIS v1.0 FAO** data is publicaly available on the KNB data repository here --> [https://doi.org/10.5063/F1CZ35N7](https://doi.org/10.5063/F1CZ35N7)
 
 ## What is the file format?
 
