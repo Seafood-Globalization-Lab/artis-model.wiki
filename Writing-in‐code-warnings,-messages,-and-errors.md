@@ -1,5 +1,13 @@
 A collection of `cli` package warnings used in the `ARTIS` model software package. Intended to be used as a formatting guide and reference for future `ARTIS` development. 
 
+### General Structure
+
+Needs work here
+
+1. Header by level of severity
+2. information
+3. follow up instructions
+
 ## Warnings and Messages
 
 ### `resolve_synonyms.R`
@@ -13,6 +21,23 @@ A collection of `cli` package warnings used in the `ARTIS` model software packag
     cli::cli_alert_warning("{n_violations} violation{?s} detected in the {.fn resolve_synonyms} taxa vector supplied to {.field sciname} argument.")
     cli::cli_alert_info("Filter the returned dataframe column {.var synonym_resolution$status} by {.val assumption_violation} to inspect.")
     cli::cli_alert_info("Apply a manual correction in {.fn clean_fb_slb_synonyms} and rerun {.fn collect_fb_slb_data}.")
+  }
+```
+
+### `clean_fb_slb_synonyms.R`
+
+```R
+  if(nrow(syn_code_counts)){
+    cli::cli_h2("Possible taxa synonym assumption violation - Check 2 {the_server}")
+    cli::cli_alert_warning("Each unique {.field synonym} name needs to map to a single {.field syn_code} and {.field spec_code}.")
+    cli::cli_alert_info("{.val {length(unique(syn_code_counts$synonym))}} synonym {?name/names} matched to more than one {.field accepted_name}, 
+      making the synonym string ambiguous in downstream prod taxa matching in {.fn query_synonyms} called in {.fn match_prod_taxa_to_fbslb}.")
+    cli::cli_alert_info("{.strong Developer Notes}:") 
+    cli::cli_ul(c(
+      "Assumption violations documented internally in {.field syn_code_counts} data frame in {.fn clean_fb_slb_synonyms}.",
+      "Manual corrections are made in in {.emph Apply manual corrections} section of {.fn clean_fb_slb_synonyms}.",
+      "Manual corrections may not be required if they are not used in the prod taxa matching process."
+    ))
   }
 ```
 
