@@ -47,3 +47,7 @@ write_parquet(artis_df, "filtered_artis_data.parquet")
 # Reload it later like this:
 artis_df <- read_parquet("filtered_artis_data.parquet")
 ```
+
+## Queued up 
+
+Range request directly from KNB path-based url operating on parquet files. This would allow filtering data before downloading entire parquet dataset. 
