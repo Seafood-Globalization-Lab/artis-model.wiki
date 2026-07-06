@@ -6,6 +6,9 @@
 - [[ARTIS Database Dictonary v1.2]]
 - [[ARTIS Raw Data Sources]]
 
+## :technologist: User Workflows
+- [[Access the ARTIS database]]
+
 ## 🛠️ Dev Workflows
 - [[Clean up git branches]]
 - [[Syncing GitHub Issue Labels Across Repos]]
@@ -18,3 +21,4 @@
 - [[Documenting New ARTIS Model Version]]
 - [[Documenting New KNB Database Release]]
 - [[Ingest New Raw Data into ARTIS]]
+- [[ARTIS Assumptions (model and data)]]
