@@ -1,5 +1,7 @@
 A collection of `cli` package warnings used in the `ARTIS` model software package. Intended to be used as a formatting guide and reference for future `ARTIS` development. 
 
+Check out the [`cli` package documentation and articles](https://cli.r-lib.org/index.html) for specifics 
+
 ## General Structure
 
 Needs work here
