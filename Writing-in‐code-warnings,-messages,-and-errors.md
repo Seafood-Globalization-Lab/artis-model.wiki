@@ -43,6 +43,29 @@ Needs work here
   }
 ```
 
+### `build_corr_tbl_prod_sciname()`
+
+```R
+  if(nrow(n_raw)) {
+    cli::cli_h2("Malformed manual corrections table - Check 1")
+    cli::cli_alert_info("{.fn build_corr_tbl_prod_sciname} table needs one row per unique {.field sciname_raw}")
+    cli::cli_alert_warning("Multiple rows detected for: {n_raw$sciname_raw}")
+  }
+```
 
 
 ## Errors
+
+### `query_synonyms.R`
+
+```R
+if (nrow(result) > 1){
+    cli::cli_h2("ARTIS Assumption Violated")
+    cli::cli_abort(c(
+      "Each {.field sciname} is expected to have a single taxonomic lineage",
+      "x" = "{.field sciname} {.val {the_sciname}} matched to a {.field {deparse(substitute(synonym_df))}} dataframe {.field synonym} value associated with more than one taxonomic lineage (i.e. more than one row)",
+      "i" = "Requires developer to make a choice and add a manual data correction to {.fn clean_fb_slb_synonyms} and rerunning {.fn collect_fb_slb_data}"
+    ),
+    call = match.call())
+  }
+```
