@@ -43,7 +43,7 @@ Needs work here
   }
 ```
 
-### `build_corr_tbl_prod_sciname()`
+### `build_corr_tbl_prod_sciname.R`
 
 ```R
   if(nrow(n_raw)) {
