@@ -1,5 +1,3 @@
-# Feature Branch Finalization Checklist
-
 Use this checklist before merging a pull request from a feature branch into `develop`.
 Adapted from the standard `usethis::use_release_issue()` release-prep workflow (as used for Posit/tidyverse package releases, e.g. Julia Silge's [Butcher package](https://github.com/tidymodels/butcher/issues/299) release checklist).
 
