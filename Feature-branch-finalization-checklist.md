@@ -48,6 +48,8 @@ git rebase develop
 git push origin release-1.2.0 --force
 ```
 
+- [ ] run `devtools::check()` again
+
 - [ ] **Notify the team** — short PR summary or Slack note so reviewers know what's landing (internal equivalent of drafting a release blog post)
 - [ ] Merge PR into develop - (FIXIT what is the recommended method / what is avialalbe)
 
