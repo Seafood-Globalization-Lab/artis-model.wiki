@@ -25,6 +25,4 @@ Adapted from the standard `usethis::use_release_issue()` release-prep workflow (
 
 ### Prep for PR merge into `develop`
 
-- [ ] **Sync branch** — `git pull` / rebase against `develop`, resolve any conflicts locally FIXIT (insert git workflow specifics)
-- [ ] **Push branch** — `git push`
-- [ ] **Notify the team** — short PR summary or Slack note so reviewers know what's landing (internal equivalent of drafting a release blog post)
+After the initial rebase call to develop, there may be merge conflicts. When going through each merge conflict, it will go conflict by conflict across all files with a conflict. In terms of nomenclature, "current" represents the "develop" branch
