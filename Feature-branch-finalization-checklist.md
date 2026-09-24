@@ -25,4 +25,30 @@ Adapted from the standard `usethis::use_release_issue()` release-prep workflow (
 
 ### Prep for PR merge into `develop`
 
+### Prep for PR merge into `develop`
+
+- [x] Ensure local develop branch is up-to-date
+```
+git checkout develop
+git pull develop
+```
+
+- [x]  Go back to feature branch with updated model 
+```
+git checkout release-1.2.0
+```
+
+- [x] Rebase your feature branch onto GitHub (origin) develop branch
+```
+git rebase develop
+```
+
+- [x] Push rebased branch (requires force push)
+```
+git push origin release-1.2.0 --force
+```
+
+- [ ] **Notify the team** — short PR summary or Slack note so reviewers know what's landing (internal equivalent of drafting a release blog post)
+- [ ] Merge PR into develop - (FIXIT what is the recommended method / what is avialalbe)
+
 After the initial rebase call to develop, there may be merge conflicts. When going through each merge conflict, it will go conflict by conflict across all files with a conflict. In terms of nomenclature, "current" represents the "develop" branch
