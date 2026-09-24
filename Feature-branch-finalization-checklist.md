@@ -21,7 +21,7 @@ Adapted from the standard `usethis::use_release_issue()` release-prep workflow (
 - [ ] **Update `CHANGELOG`** — add an entry under the current unreleased/dev section describing the new scripts/feature; reference the relevant commit hash(es) (short SHA, e.g. `a1b2c3d`) and/or PR/issue number so each entry is traceable back to the exact change. 
 > [!TIP]
 >Use GenAI skill `draft-changelog-entry` in `lab-genAI-toolbox` to complete this task. 
-- [ ] **Update README** (if releasing onto `main`)
+- [ ] **Update README** (if releasing onto `develop`)
 
 ### Prep for PR merge into `develop`
 
