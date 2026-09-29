@@ -4,6 +4,11 @@ Over time, local repositories accumulate branches that have already been merged 
 on the remote. They create clutter and can cause confusion if you forget their status or they
 diverge from the remote.
 
+## When to Do This
+
+- After a pull request is merged
+- Periodically as part of repository maintenance
+
 ## Step 1: Review Current Branch State
 
 Before making any changes, review the current state of all branches.
@@ -90,9 +95,3 @@ git fetch --prune
 - Your current branch is never affected by the cleanup commands above.
 - Purely local branches that were never pushed will not appear as `gone` and will be unaffected.
 - Run `git branch -vv` at any time to see the full status of all local branches and their remote counterparts.
-
-## When to Do This
-
-- After a pull request is merged
-- After a sprint ends
-- Periodically as part of repository maintenance
