@@ -6,10 +6,24 @@ diverge from the remote.
 
 ## Step 1: Review Current Branch State
 
-Before making any changes, review the current state of all local and remote branches:
+Before making any changes, review the current state of all branches.
+
+To see all local and remote tracking branches:
 
 ```bash
 git branch -a
+```
+
+To see local branches only, with the last commit SHA and message for each:
+
+```bash
+git branch -v
+```
+
+To see local branches with remote tracking info (used in the steps below):
+
+```bash
+git branch -vv
 ```
 
 ## Step 2: Fetch and Prune Remote Tracking Refs
@@ -20,7 +34,7 @@ Sync your local knowledge of the remote and remove references to branches that n
 git fetch --prune
 ```
 
-This does **not** delete your local branches — it only updates remote tracking refs (e.g., `origin/my-branch`).
+This does not delete your local branches — it only updates remote tracking refs (e.g., `origin/my-branch`).
 
 ## Step 3: Identify Stale Local Branches
 
@@ -34,13 +48,13 @@ Branches marked `gone` had a remote tracking branch that no longer exists on Git
 
 ## Step 4: Delete Stale Local Branches
 
-This project uses a **rebase-and-merge** workflow for all pull requests (feature branches
+This project uses a rebase-and-merge workflow for all pull requests (feature branches
 into `develop`, `develop` into `main`). Because rebasing rewrites commit SHAs, Git cannot
-confirm that a rebased branch's original commits are present in the target branch's history —
+confirm that a rebased branch's original commits are present in the target branch's history,
 even when all the changes are there. As a result, the safe-delete flag (`-d`) will often
 refuse to delete branches that have been fully merged via rebase.
 
-**Force delete is the correct command for this workflow:**
+Force delete is the correct command for this workflow:
 
 ```bash
 git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D
@@ -73,6 +87,12 @@ git fetch --prune
 
 ## Notes
 
-- Your **current branch** is never affected by the cleanup commands above.
-- Purely local branches that were never pushed will **not** appear as `gone` and will be unaffected.
+- Your current branch is never affected by the cleanup commands above.
+- Purely local branches that were never pushed will not appear as `gone` and will be unaffected.
 - Run `git branch -vv` at any time to see the full status of all local branches and their remote counterparts.
+
+## When to Do This
+
+- After a pull request is merged
+- After a sprint ends
+- Periodically as part of repository maintenance
