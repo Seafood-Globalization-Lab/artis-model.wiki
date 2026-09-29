@@ -1,23 +1,36 @@
+# Cleaning Up Stale Local Branches
+
 This guide covers how to remove stale local branches that no longer exist on the remote (GitHub).
 
-Over time, local git repositories accumulate branches that have already been merged
-and deleted on the remote. They can cause problems when the user forgets their status, they diverge from the origin version, and they create clutter.
+Over time, local repositories accumulate branches that have already been merged and deleted
+on the remote. They create clutter and can cause confusion if you forget their status or they
+diverge from the remote.
 
-The commands below help you identify and remove them.
+---
 
-## Step 1: Fetch and Prune Remote Tracking Refs
+## Step 1: Review Current Branch State
 
-First, sync your local knowledge of the remote and remove any references to
-branches that no longer exist there:
+Before making any changes, review the current state of all local and remote branches:
+
+```bash
+git branch -a
+```
+
+---
+
+## Step 2: Fetch and Prune Remote Tracking Refs
+
+Sync your local knowledge of the remote and remove references to branches that no longer exist there:
 
 ```bash
 git fetch --prune
 ```
 
-This does **not** delete your local branches — it only updates remote tracking
-refs (e.g., `origin/my-branch`).
+This does **not** delete your local branches — it only updates remote tracking refs (e.g., `origin/my-branch`).
 
-## Step 2: Identify Stale Local Branches
+---
+
+## Step 3: Identify Stale Local Branches
 
 List local branches whose remote counterpart is gone:
 
@@ -25,51 +38,57 @@ List local branches whose remote counterpart is gone:
 git branch -vv | grep ': gone]'
 ```
 
-Branches marked `gone` had a remote tracking branch that no longer exists.
+Branches marked `gone` had a remote tracking branch that no longer exists on GitHub.
 
-## Step 3: Delete Stale Local Branches
+---
 
-### Safe delete (only deletes fully merged branches)
+## Step 4: Delete Stale Local Branches
 
-```bash
-git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d
-```
+This project uses a **rebase-and-merge** workflow for all pull requests (feature branches
+into `develop`, `develop` into `main`). Because rebasing rewrites commit SHAs, Git cannot
+confirm that a rebased branch's original commits are present in the target branch's history —
+even when all the changes are there. As a result, the safe-delete flag (`-d`) will often
+refuse to delete branches that have been fully merged via rebase.
 
-### Force delete (deletes regardless of merge status)
+**Force delete is the correct command for this workflow:**
 
 ```bash
 git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -D
 ```
 
-> **Caution:** Use `-D` carefully — it will delete branches with unmerged commits.
-
-## Delete Stale Remote (GitHub) Branches
+If you want to be cautious, run the safe delete first and review any branches it refuses
+before force-deleting them individually:
 
 ```bash
-git branch -a
+# Safe delete — skips branches with unrecognized commit history
+git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d
+
+# Force delete a specific branch after confirming its PR was merged on GitHub
+git branch -D branch-name
 ```
 
-```bash 
-git push origin --delete develop-feature-branch-name
+---
+
+## Step 5 (Optional): Delete a Remote Branch on GitHub
+
+If a branch was not automatically deleted after its PR was merged, remove it from GitHub manually:
+
+```bash
+git push origin --delete branch-name
 ```
+
+Then re-run Step 2 to prune the now-stale remote tracking ref:
 
 ```bash
 git fetch --prune
 ```
 
+---
 
 ## Notes
 
-- Your **current branch** will never be deleted by these commands.
-- Purely local branches you never pushed will **not** appear as `gone` and will
-  be unaffected.
-- Run `git branch -vv` at any time to see the full status of all local branches
-  and their remote counterparts.
+- Your **current branch** is never affected by the cleanup commands above.
+- Purely local branches that were never pushed will **not** appear as `gone` and will be unaffected.
+- Run `git branch -vv` at any time to see the full status of all local branches and their remote counterparts.
 
-## When to Do This
-
-Good times to run this cleanup:
-
-- After a sprint ends
-- After a pull request is merged
-- Periodically as part of repository maintenance
+--~~
