@@ -1,12 +1,8 @@
-# Cleaning Up Stale Local Branches
-
 This guide covers how to remove stale local branches that no longer exist on the remote (GitHub).
 
 Over time, local repositories accumulate branches that have already been merged and deleted
 on the remote. They create clutter and can cause confusion if you forget their status or they
 diverge from the remote.
-
----
 
 ## Step 1: Review Current Branch State
 
@@ -15,8 +11,6 @@ Before making any changes, review the current state of all local and remote bran
 ```bash
 git branch -a
 ```
-
----
 
 ## Step 2: Fetch and Prune Remote Tracking Refs
 
@@ -28,8 +22,6 @@ git fetch --prune
 
 This does **not** delete your local branches — it only updates remote tracking refs (e.g., `origin/my-branch`).
 
----
-
 ## Step 3: Identify Stale Local Branches
 
 List local branches whose remote counterpart is gone:
@@ -39,8 +31,6 @@ git branch -vv | grep ': gone]'
 ```
 
 Branches marked `gone` had a remote tracking branch that no longer exists on GitHub.
-
----
 
 ## Step 4: Delete Stale Local Branches
 
@@ -67,8 +57,6 @@ git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d
 git branch -D branch-name
 ```
 
----
-
 ## Step 5 (Optional): Delete a Remote Branch on GitHub
 
 If a branch was not automatically deleted after its PR was merged, remove it from GitHub manually:
@@ -83,12 +71,8 @@ Then re-run Step 2 to prune the now-stale remote tracking ref:
 git fetch --prune
 ```
 
----
-
 ## Notes
 
 - Your **current branch** is never affected by the cleanup commands above.
 - Purely local branches that were never pushed will **not** appear as `gone` and will be unaffected.
 - Run `git branch -vv` at any time to see the full status of all local branches and their remote counterparts.
-
---~~
