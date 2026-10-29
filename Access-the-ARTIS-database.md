@@ -10,6 +10,9 @@ ARTIS outputs are stored as [Parquet files](https://parquet.apache.org/) — a c
 - On-disk filtering using `arrow::open_dataset()` (predicate pushdown)
 - Fast data access without loading the entire file into memory
 
+> [!TIP]
+> Read more in the [Apache Arrow R Cookbook](https://arrow.apache.org/cookbook/r/index.html) 
+
 `parquet` is an open-source Apache Arrow file type. There is likely an software implementation for your language of choice (Javascript, Python, R etc.)  
 
 ## Example: Working with ARTIS Parquet Files in R
