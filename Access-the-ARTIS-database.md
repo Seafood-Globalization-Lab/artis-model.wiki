@@ -34,7 +34,7 @@ artis_filtered <- artis_ds %>%
     (hs_version == "HS02" & year >= 2004 & year <= 2009) |
     (hs_version == "HS07" & year >= 2010 & year <= 2012) |
     (hs_version == "HS12" & year >= 2013 & year <= 2020) |
-    (hs_version == "HS17" & year >= 2017 & year <= max(year)
+    (hs_version == "HS17" & year >= 2021 & year <= max(year))
   )
 
 # Load into memory with collect()
