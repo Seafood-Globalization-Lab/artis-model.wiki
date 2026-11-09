@@ -9,7 +9,7 @@ This workflow preserves reproducibility of AWS runs while maintaining clean Git 
 
 > [!IMPORTANT]
 > The software development protocol for `artis-model` uses 2 kinds of tags in the following format: 
->   - AWS run tags on any branch (*e.g* `git tag -a run/ARTIS_<release to be>_<production type>_<yyyy_mm_dd>`)
+>   - AWS run tags on any branch (*e.g* `git tag run/ARTIS_<release>_<production-type>_<yyyy_mm_dd>`)
 >   - Model version releases on `main` (*e.g.* `git tag -a v1.1.0 -m "Official release 1.1.0"`)
 
 This example workflow is for a **maintenance release v1.2.0** from an older stable base (v1.1.0) while your `develop` branch has moved far ahead with v2.0.0 changes. This workflow allows you to:
